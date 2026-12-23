@@ -1,0 +1,86 @@
+ALTERAÇÕES DE DATA DE PROVA ONLINE E
+CLÁUSULAS DO
+EDITAL DO PROCESSO DE SELEÇÃO
+Programa de Residência em TIC 16
+BRISA – UNILAB
+Executora: Parceira:
+Redenção, 22 de dezembro de 2026
+CONSIDERANDO:
+a. A ocorrência de problemas técnicos que impediram a realização da prova online na data
+e hora anteriormente agendadas;
+b. A conveniência de não prejudicar os(as) alunos(as) da capacitação e oferecer alternativa
+adequada para a realização da prova;
+UNILAB E BRISA, DE COMUM ACORDO, CONFORME ITEM 10.8 DO EDITAL, DECIDEM:
+1. Alterar o cronograma constante do Edital do Programa Residência em TIC 16 publicado
+no dia 2 de setembro de 2026, em que a data da prova fina online do Nivelamento em
+Computação Básica, anteriormente prevista para o dia 21/12/2026, passa a ser no dia
+28/12/2026, com mudanças também nas datas de publicação do resultado, a ocorrer no
+dia 30/12/2026, da interposição de recursos, que passará a ser no período de 4 a
+5/1/2027, e na publicação da lista de convocados para a prova presencial, a ocorrer no
+dia 7/1/2027;
+2. Alterar as cláusulas 5.2.13 e 5.2.15 do edital publicado e revogar a cláusula 5.2.14, para
+que todos os alunos aprovados na prova online estejam habilitados a fazer a prova
+presencial;
+3. Ficam mantidas todas as demais cláusulas, datas e prazos constantes do edital;
+4. Com essas alterações, as cláusulas de 5.2.13 a 5.2.15 passarão a ter a seguinte redação:
+‘5.2.13. Os(as) aprovados(as) na prova online da etapa de Nivelamento estarão
+habilitados a participar da prova presencial, a qual classificará os 50 melhores para a etapa
+de Imersão.
+‘5.2.14. (Revogada)
+‘5.2.15. A relação preliminar dos(as) candidatos(as) classificados(as) para participarem
+da prova presencial será divulgada na data estabelecida no cronograma do item 8.’
+5. O cronograma completo do Edital passa a ser o constante da tabela a seguir:
+Evento Data/Período
+Período de inscrição 2/9/2026 a 2/10/2026
+Divulgação da lista preliminar de candidatos(as)
+selecionados(as) para o Nivelamento em Computação
+Básica
+5/10/2026
+Período de recurso do processo de seleção para o
+Nivelamento em Computação Básica 6/10/2026 a 7/10/2026
+Resposta aos recursos do processo de seleção para o
+Nivelamento em Computação Básica 9/10/2026
+Divulgação da lista final de candidatos(as) selecionados(as)
+para o Nivelamento em Computação Básica 13/10/2026
+Confirmação da participação pelos(as) candidatos(as)
+selecionados(as) para o Nivelamento em Computação
+Básica
+14/10/2026 a 15/10/2026
+Apresentação online da fase de Nivelamento em
+Computação Básica – 11h às 11h45, horário de Brasília 20/10/2026
+Etapa de Nivelamento em Computação Básica 20/10/2026 a 20/12/2026
+Palestra de abertura do Programa 29/10/2026
+Prova final do Nivelamento em Computação Básica online
+– das 20h às 21h, horário de Brasília 28/12/2026
+Divulgação da lista preliminar de candidatos(as)
+selecionados(as) para a prova presencial 30/12/2026
+Período de recursos após divulgação da lista de
+selecionados(as) 4/1/2027 a 5/1/2027
+Resposta aos recursos 6/1/2027
+Divulgação da lista final dos(as) alunos(as) selecionados(as)
+para a prova presencial 7/1/2027
+Realização da prova presencial, das 11h às 12h, horário de
+Brasília 12/1/2027
+Evento Data/Período
+Emissão dos certificados da etapa de Nivelamento em
+Computação Básica 12/1/2027
+Publicação da lista dos(as) alunos(as) selecionados(as) para
+a Imersão em Computação Avançada 13/1/2027
+Confirmação por parte dos(as) alunos(as) da participação
+na Imersão em Computação Avançada, com o envio dos
+dados bancários
+14/1/2027 a 15/1/2027
+Assinatura dos contratos de participação na Imersão em
+Computação Avançada 14/1/2027 a 17/1/2027
+Início Etapa de Imersão em Computação Avançada 25/1/2027
+Treinamento de Integração presencial para a Imersão em
+Computação Avançada 25/1/2027 a 29/1/2027
+Desenvolvimento dos Projetos de Imersão em Computação
+Avançada 25/1/2027 a 26/7/2027
+Avaliação parcial dos projetos – presencial 24/3/2027
+Avaliação final dos projetos e dos(as) alunos(as) –
+presencial 29/7/2027
+Depósito dos documentos do projeto no repositório
+indicado pela BRISA 5/8/2027
+Emissão dos certificados da etapa de Imersão em
+Computação Avançada 10/8/2027

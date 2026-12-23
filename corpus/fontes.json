@@ -1,0 +1,26 @@
+[
+  {
+    "id": "EDITAL",
+    "titulo": "Edital Residência em TIC Unilab/BRISA 2026",
+    "data": "2026-09",
+    "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+    "tipo": "pdf",
+    "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf"
+  },
+  {
+    "id": "ALTERACAO",
+    "titulo": "Alteração do cronograma e de cláusulas do edital",
+    "data": "2026-12-22",
+    "vigencia": "Vigente; prevalece sobre o edital original",
+    "tipo": "pdf",
+    "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20UNILAB_t1_alt.%20cronograma_v1%200.pdf"
+  },
+  {
+    "id": "SITE",
+    "titulo": "Página do programa: perguntas frequentes e cronograma",
+    "data": "2026-12-22",
+    "vigencia": "Conteúdo da página na data da coleta",
+    "tipo": "html",
+    "url": "https://residencia-tic.unilab.edu.br/"
+  }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "id": "EDITAL-001",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Abertura",
+  "texto": "EDITAL DO PROCESSO DE SELEÇÃO\nPrograma de Residência em TIC 16\nBRISA – UNILAB\nExecutora: Parceira:\nRedenção, 2 de setembro de 2026\nSumário\n1. Apresentação 3\n2. Objetivo 3\n3. Público-alvo 3\n4. Inscrição 3\n5. Etapa de Nivelamento em Computação Básica 6\n5.1. Seleção e matrícula 6\n5.2. Etapa de Nivelamento em Computação Básica - execução 8\n6. Etapa de Imersão em Computação Avançada - Execução 12\n6.1. Desenvolvimento das atividades 12\n6.2. Avaliação 14\n7. Comunicação oficial e divulgação dos resultados 15\n8. Cronograma 15\n9. Do descumprimento das regras do edital e desligamento 17\n10. Disposições gerais 18"
+ },
+ {
+  "id": "EDITAL-002",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO I - Resumo do processo de inscrição 20",
+  "texto": "ANEXO I - Resumo do processo de inscrição 20"
+ },
+ {
+  "id": "EDITAL-003",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO II - Documentos necessários para inscrição 22",
+  "texto": "ANEXO II - Documentos necessários para inscrição 22"
+ },
+ {
+  "id": "EDITAL-004",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO III - Orientação para a inscrição no Programa Residência em TIC 23",
+  "texto": "ANEXO III - Orientação para a inscrição no Programa Residência em TIC 23"
+ },
+ {
+  "id": "EDITAL-005",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IV - Tipologias de deficiências elegíveis para pessoas com deficiência ou",
+  "texto": "ANEXO IV - Tipologias de deficiências elegíveis para pessoas com deficiência ou\nneurodivergentes 25"
+ },
+ {
+  "id": "EDITAL-006",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO V - Modelo de autodeclaração para cota Negro/Pardo/Quilombola/Indígena/Cigano 26",
+  "texto": "ANEXO V - Modelo de autodeclaração para cota Negro/Pardo/Quilombola/Indígena/Cigano 26"
+ },
+ {
+  "id": "EDITAL-007",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO VI - Modelo de autodeclaração de residência 27",
+  "texto": "ANEXO VI - Modelo de autodeclaração de residência 27"
+ },
+ {
+  "id": "EDITAL-008",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO VII - Orientação para a realização da prova final online da Etapa de Nivelamento em",
+  "texto": "ANEXO VII - Orientação para a realização da prova final online da Etapa de Nivelamento em\nComputação Avançada 28"
+ },
+ {
+  "id": "EDITAL-009",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO VIII - Critérios de Avaliação da Etapa de Imersão em Computação Avançada 29",
+  "texto": "ANEXO VIII - Critérios de Avaliação da Etapa de Imersão em Computação Avançada 29"
+ },
+ {
+  "id": "EDITAL-010",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "ANEXO IX - Municípios do Maciço de Baturité 31\n1. Apresentação\nA BRISA, no âmbito dos Projetos de Interesse Nacional nas Áreas de TIC (PPI) do Ministério da\nCiência, Tecnologia e Inovações (MCTI), com recursos da Lei nº 8.248, de 23 de outubro de\n1991, publicado como Residência em TIC 16, DOU 01245.017354/2024-69, em 27/11/2024, do\nprograma PPI SOFTEX, coordenado pela Associação para Promoção da Excelência do Software\nBrasileiro - Softex, torna público a abertura do processo seletivo para a primeira turma em\nparceria com a UNILAB (Programa Residência em TIC BRISA-UNILAB) para o Projeto de\nRedenção – CE.\nEsse edital destina-se preferencialmente a candidatos residentes em Redenção e nos demais\nmunicípios do Maciço do Baturité, relacionados no Anexo IX, incluindo os respectivos distritos.\n2. Objetivo\nFormar profissionais qualificados em programação avançada para atender às demandas do\nmercado de Redenção e nos demais municípios do Maciço do Baturité."
+ },
+ {
+  "id": "EDITAL-011",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "3. Público-alvo\n3.1. São elegíveis a participarem do programa candidatos(as) residentes preferencialmente\nem Redenção e nos demais municípios do Maciço do Baturité, relacionados no Anexo\nIX, incluindo os respectivos distritos, que sejam:\n3.1.1. Graduados ou graduandos em curso de nível superior das áreas de ciências\nexatas (engenharias, computação, física, matemática, química, tecnologia da\ninformação etc.), seja tecnólogo, bacharelado ou licenciatura;\n3.1.2. Formados em cursos técnicos integrados ao nível médio na área de ciências\nexatas.\n4. Inscrição\n4.1. A inscrição deve ser realizada no endereço eletrônico\nhttps://inscricoesrestic.brisabr.com.br/ até a data limite prevista no cronograma\nconstante da tabela 1 do item 8 deste edital.\n4.1.1. Concluído o processo de inscrição, o(a) candidato(a) receberá, no endereço de\ne-mail indicado, a confirmação da inscrição, com as informações preenchidas,\npara sua revisão."
+ },
+ {
+  "id": "EDITAL-012",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "4.1.1.1. Após o cadastro, caso haja alguma informação incorreta ou haja\nnecessidade de alteração ou atualização de alguma informação enviada,\ne que não possa ser corrigida diretamente no sistema de inscrições, o(a)\ncandidato(a) deverá enviar um e-mail para\nsuporteunilab@brisabr.com.br solicitando a correção.\n4.1.1.2. Após a análise da documentação, e se esta estiver completa e em\nconformidade com os requisitos deste edital, o(a) candidato(a) receberá\num e-mail confirmando a habilitação da sua inscrição.\n4.1.2. Caso seja necessário ajustar o e-mail cadastrado, o(a) candidato(a) deve entrar\nem contato com suporteunilab@brisabr.com.br.\n4.1.3. O(A) candidato(a) deve informar obrigatoriamente sua conta ativa no LinkedIn®.\n4.1.4. O(A) candidato(a) deve informar um número de CPF válido, sendo permitida\numa única inscrição por pessoa física.\n4.1.4.1. Caso o(a) candidato(a) se inscreva mais de uma vez, será considerada\nsomente a última inscrição."
+ },
+ {
+  "id": "EDITAL-013",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "4.1.5. O(A) candidato(a) que informar dados inválidos ou de outra pessoa será\ndesclassificado.\n4.1.6. O Anexo I contém uma tabela com o resumo do processo de inscrição; o Anexo\nII, as informações sobre os documentos necessários para a inscrição dos\ncandidatos, e o Anexo III contém orientações detalhadas para a inscrição no\nPrograma Residência em TIC na plataforma de inscrições.\n4.2. Não estão aptos a participar da capacitação deste edital:\na) Membros da equipe de gestão do programa, sejam da BRISA ou de qualquer\nparceiro envolvido na implementação do programa, direta ou indiretamente;\nb) Pessoas que tenham participado da etapa de Imersão em Computação Avançada\nem outras turmas dos projetos de Residência em TIC executados pela BRISA, tendo\nou não obtido aprovação;\nc) Pessoas que já estejam cursando a etapa de Nivelamento em Computação Básica em\noutras turmas dos projetos de Residência em TIC executados pela BRISA."
+ },
+ {
+  "id": "EDITAL-014",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "4.2.1. Caso sejam feitas inscrições de pessoas nessas condições de inabilitação, elas\nserão desclassificadas do processo.\n4.3. Não é vedada a participação de pessoas que tenham se inscrito em turmas anteriores e\nnão tenham sido classificadas para a etapa de Imersão em Computação Avançada ou,\npor motivos de força maior, não tenham podido iniciar essa etapa de Imersão em\nComputação Avançada.\n4.4. Ao se inscrever, o(a) candidato(a) concorda que, caso aprovado para a etapa de\nImersão em Computação Avançada, será exigida, nesta etapa, dedicação de uma média\nde 20 (vinte) horas semanais, ao longo dos seis meses, perfazendo o total de 480 horas,\nincluindo as atividades presenciais previstas.\n4.4.1. As atividades presenciais da etapa de Imersão serão realizadas na UNILAB –\nCampus das Auroras, situado em Redenção – CE.\n4.4.2. As atividades presenciais obrigatórias, conforme cronograma do item 8, são:"
+ },
+ {
+  "id": "EDITAL-015",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "4.4.2.1. Semana de Treinamento de Integração presencial para a Imersão;\n4.4.2.2. Avaliação parcial;\n4.4.2.3. Avaliação final;\n4.4.2.4. Reuniões semanais com o professor orientador do projeto.\n4.5. Das vagas reservadas para pessoas com deficiência (PCD) ou neurodivergentes - Será\nreservado um percentual de 5% (cinco por cento) das vagas oferecidas aos(às)\ncandidatos(as) que se enquadrem nos critérios definidos neste item.\n4.5.1. Consideram-se pessoas com deficiência ou neurodivergentes aquelas que se\nenquadram nas condições especificadas no Anexo IV.\n4.5.2. Em casos não previstos entre os especificados, o candidato deverá apresentar\nlaudos específicos e válidos, que serão avaliados pela comissão do programa.\n4.5.3. Os(as) candidatos(as) que desejarem concorrer às vagas reservadas para pessoas\ncom deficiência e neurodivergentes deverão, no ato da inscrição, informar a\nopção no campo próprio do formulário de inscrição."
+ },
+ {
+  "id": "EDITAL-016",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "4.5.4. Os(as) candidatos(as) que desejarem concorrer às vagas reservadas para pessoas\ncom deficiência e neurodivergentes, deverão encaminhar, no ato da inscrição,\nlaudo médico que ateste sua condição, conforme disposto nos itens 4.5.1 e 4.5.2.\n4.5.5. O laudo médico pode ser substituído por documento oficial que ateste a\ncondição de pessoas com deficiência ou neurodivergentes (a exemplo de CNH).\n4.6. Das vagas reservadas para negros, pardos, indígenas, quilombolas e ciganos - Será\nreservado um percentual de 20% (vinte por cento) das vagas deste edital para\ncandidatos(as) que se autodeclarem negros, pardos, indígenas, quilombolas e ciganos,\nde acordo com os parâmetros estabelecidos pela Lei nº 12.990, de 9 de junho de 2014,\ne pela Resolução 040, de 20 de agosto de 2021, da UNILAB.\n4.6.1. O(A) candidato(a) que desejar concorrer às vagas reservadas para negros, pardos,\nindígenas, quilombolas e ciganos deverá, no ato da inscrição e sob sua exclusiva\nresponsabilidade, optar por concorrer a essas vagas no campo próprio do\nformulário de inscrição, e encaminhar sua autodeclaração assinada (conforme\nmodelo no Anexo V)."
+ },
+ {
+  "id": "EDITAL-017",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "4.7. Das vagas reservadas para mulheres – Será reservado um percentual de 20% (vinte\npor cento) das vagas deste edital para mulheres.\n4.7.1. A candidata que desejar concorrer às vagas reservadas para mulheres deverá,\nno ato da inscrição e sob sua exclusiva responsabilidade, optar por concorrer a\nessas vagas no campo próprio do formulário de inscrição.\n4.8. Das vagas reservadas para pessoas com idade acima de 45 anos (45+) – Será\nreservado um percentual de 5% (cinco por cento) das vagas deste edital para pessoas\ncom idade igual ou superior a 45 anos (45+), completada até a data da sua inscrição.\n4.8.1. O(A) candidato(a) que desejar concorrer às vagas reservadas para pessoas acima\nde 45 anos deverá, no ato da inscrição e sob sua exclusiva responsabilidade,\noptar por concorrer a essas vagas no campo próprio do formulário de inscrição.\n4.8.1.1. A idade será confirmada pelas informações constantes do documento de\nidentidade enviado."
+ },
+ {
+  "id": "EDITAL-018",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "4.9. Das vagas reservadas para alunos(as) internacionais oriundos(as) de países da\nComunidade dos Países de Língua Portuguesa (CPLP) – Será reservado um percentual\nde 10% (dez por cento) das vagas deste edital para alunos(as) internacionais\noriundos(as) da Comunidade dos Países de Língua Portuguesa (CPLP).\n4.9.1. O(A) candidato(a) que desejar concorrer às vagas reservadas para alunos(as)\ninternacionais oriundos(as) da Comunidade dos Países de Língua Portuguesa\n(CPLP) deverá, no ato da inscrição e sob sua exclusiva responsabilidade, optar\npor concorrer a essas vagas no campo próprio do formulário de inscrição.\n4.9.2. Para inscrição, o(a) candidato(a) deve estar com sua documentação em situação\nregular junto ao Departamento de Polícia Federal.\n4.9.3. A origem será confirmada pelas informações constantes do documento de\nidentidade enviado.\n4.10. Somente será aceita a indicação de uma única categoria de vagas reservadas para\ncotas, não sendo permitida a cumulatividade."
+ },
+ {
+  "id": "EDITAL-019",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "4.11. Não será permitida mudança de categoria de vagas (cota) após o encerramento das\ninscrições.\n5. Etapa de Nivelamento em Computação Básica\n5.1. Seleção e matrícula\n5.1.1. A etapa de Nivelamento objetiva uniformizar os conhecimentos dos\nparticipantes nos temas fundamentais, para a continuidade dos estudos na\netapa de Imersão.\n5.1.2. A etapa de Nivelamento é totalmente à distância (assíncrona) e terá a duração\nde dois meses.\n5.1.3. Os candidatos à etapa de Nivelamento serão classificados de acordo com os\nseguintes critérios:\na. Estejam cursando graduação ou já graduados em área de engenharia ou\nexatas:\ni. 5 pontos para cursos de Engenharia (exceto os de Engenharia de\nSoftware, Engenharia de Computação ou similares);\nii. 4 pontos para outros cursos de ciências exatas (exceto os de Engenharia\nde Software, Engenharia de Computação, Ciência da Computação,\nSistemas de Informação, Análise de Sistemas ou similares na área de TI);\niii. 1 ponto para cursos de Engenharia de Software, Engenharia de\nComputação, Ciência da Computação, Sistemas de Informação, Análise\nde Sistemas ou similares na área de TI.\nb. 3 pontos para formados em cursos técnicos integrados ao nível médio na\nárea de ciências exatas."
+ },
+ {
+  "id": "EDITAL-020",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.1.3.1. A pontuação registrada pelo(a) candidato(a) no ato da inscrição, de\nacordo com seu grau de escolaridade, poderá ser modificada durante a\nanálise da documentação para estar em conformidade com o\ncomprovante apresentado.\n5.1.3.2. A pontuação descrita no item 5.1.3 não tem caráter cumulativo.\n5.1.4. O critério de desempate será a data de nascimento do candidato, em que os\nmais idosos terão prioridade sobre os demais e, persistindo o empate, será a\ndata e hora da inscrição, com prioridade para a mais antiga, sempre\nrespeitando as cotas.\n5.1.5. Os(As) alunos(as) deverão dispor de equipamentos e recursos de infraestrutura\nfísica e tecnológica para a etapa de Nivelamento em Computação Básica.\n5.1.6. O(A) candidato(a) inscrito(a) na categoria de pessoas com deficiência e/ou\nneurodivergentes deve providenciar os recursos de tecnologias assistivas em\nseus respectivos equipamentos (computadores, notebooks ou equipamentos\nsimilares) para participar do treinamento, de acordo com sua necessidade\nespecífica."
+ },
+ {
+  "id": "EDITAL-021",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.1.7. Os(As) candidatos(as) serão classificados com base na pontuação obtida\nconforme o item 5.1.3 e os 250 (duzentos e cinquenta) mais bem pontuados\nserão chamados para formalizarem sua participação no programa, começando\npela etapa de Nivelamento em Computação Básica.\n5.1.8. As vagas desta etapa serão distribuídas da seguinte forma:\nVagas\ntotais\nAmpla\nconcorrência\nPCDs\n(5%)\nNegros,\npardos,\nquilombolas,\nindígenas e\nciganos\n(20%)\nMulheres\n(20%)\n45+\n(5%)\nOriundos\nCPLP\n(10%)\n250 99 13 50 50 13 25\n5.1.9. A seleção para as cotas será feita entre os(as) candidatos(as) que preencham os\nrequisitos para participação e forem classificados(as), de acordo com os\ncritérios estabelecidos.\n5.1.10. Caso as vagas reservadas para cotas não sejam preenchidas em sua\ntotalidade, as remanescentes serão preenchidas por ampla concorrência.\n5.1.11. As pessoas que se inscreverem nas vagas de cotas e não forem selecionadas\nna categoria pretendida participarão normalmente do processo seletivo,\nentre aquelas da ampla concorrência."
+ },
+ {
+  "id": "EDITAL-022",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.1.12. A critério das entidades executora (BRISA) e parceira (UNILAB), e dependendo\ndas condições operacionais locais e da plataforma, poderá ser chamada uma\nquantidade adicional de alunos para a fase de Nivelamento em Computação\nBásica, com o objetivo de oferecer oportunidade de capacitação inicial a mais\npessoas.\n5.1.13. O resultado da seleção será publicado no site\nhttps://residencia-tic.unilab.edu.br, contendo a lista dos 250 selecionados e\nmais uma lista de espera.\n5.1.14. Os(as) alunos(as) selecionados(as) receberão uma mensagem no e-mail\ncadastrado no momento da inscrição, com um link para confirmar sua\nparticipação.\n5.1.15. A confirmação através do link deverá ser feita até a data prevista no\ncronograma do item 8.\n5.1.16. Caso o e-mail com o link de confirmação não seja recebido, essa situação\ndeve ser informada por mensagem ao suporteunilab@brisabr.com.br, em até\n1 (um) dia após a data prevista no cronograma do item 8 para a publicação\ndo resultado, para que seja providenciado o reenvio do e-mail."
+ },
+ {
+  "id": "EDITAL-023",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.1.17. O(A) aluno(a) que não confirmar a participação no prazo estabelecido no\nitem 5.1.15 será desclassificado(a) por desistência.\n5.1.18. Feita a confirmação de interesse, o(a) aluno(a) receberá um novo e-mail,\ncontendo suas credenciais para acesso ao ambiente virtual de aprendizado.\n5.1.19. Caso o(a) aluno(a) não receba a mensagem com as credenciais, deve solicitar\no reenvio por mensagem a suporteunilab@brisabr.com.br.\n5.1.20. Decorrido o prazo estabelecido para confirmação e caso haja candidatos(as)\nque não confirmem a participação, serão convocados(as) outros\ncandidatos(as) conforme a ordem da lista de espera, sempre respeitadas as\ncotas.\n5.1.21. Os pedidos de recursos sobre o resultado preliminar deverão ser\nencaminhados por e-mail para suporteunilab@brisabr.com.br no prazo\nestabelecido pelo cronograma no item 8.\n5.1.21.1. Os recursos apresentados devem ser acompanhados de evidências\nque comprovem o argumento ou o questionamento feito."
+ },
+ {
+  "id": "EDITAL-024",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.1.21.2. Os recursos serão respondidos no prazo do cronograma constante\nno cronograma do item 8.\n5.1.21.3. Os recursos enviados para outro endereço de e-mail que não seja o\nexigido no item 5.1.21 não serão apreciados e serão sumariamente\ndescartados.\n5.1.21.4. Caso o recurso seja acatado, o(a) candidato(a) será chamado(a) em\nadição aos 250 candidatos previamente selecionados,\ndispensando-se a publicação de nova lista de classificados.\n5.1.22. Não serão aceitas substituições ou acréscimos de documentos pelo(a)\ncandidato(a), nem alterações de dados cadastrais, após o encerramento das\ninscrições, nem mesmo durante o período de pedido de recurso.\n5.2. Etapa de Nivelamento em Computação Básica - execução\n5.2.1. A etapa de Nivelamento em Computação Básica, com 180 horas, terá como\nfoco a uniformização dos conhecimentos básicos e o desenvolvimento das\nhabilidades de autoestudo e organização do trabalho. Para esta etapa, será\nusada uma plataforma de EaD com os cursos de:\na. Curso Introdutório;\nb. Lógica de Programação;\nc. Programação Python;\nd. Organização de Computadores;\ne. Banco de Dados;\nf. Empreendedorismo e Gerência de Projetos;\ng. Introdução a UI/UX;\nh. Introdução à Engenharia de Requisitos;\ni. Desenvolvimento de Aplicativos Mobile;\nj. BI & Big Data;\nk. Fundamento de IA e Modelos de Linguagem;\nl. Programando Aplicações com IA;\nm. Agentes de IA;\nn. Internet das Coisas."
+ },
+ {
+  "id": "EDITAL-025",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.2.2. Os cursos a, b, c, d, e e f do item 5.2.1 são obrigatórios e, caso não realizados,\nimplicam a reprovação do(a) aluno(a), mesmo com obtenção da nota mínima\nna avaliação final.\n5.2.3. Os cursos estarão organizados em formato de verbetes autocontidos, com\nconceitos, vídeos explicativos, exemplos de uso e lista de exercícios de fixação.\n5.2.4. Durante a etapa de Nivelamento em Computação Básica os alunos terão apoio\nde Professor de EaD (Instrutor), para apoio nas dúvidas relacionadas ao\nconteúdo dos cursos, e de Monitor de EaD, para apoio em assuntos ligados ao\nuso da plataforma de treinamento.\n5.2.5. Os(as) alunos(as) contarão com sistema de comunicação a ser escolhido pela\nUNILAB para apoiar o processo de aprendizagem durante esta etapa, para\ninteração entre si e com o professor.\n5.2.6. Os(as) alunos(as) serão convidados(as) a participar de reuniões virtuais\nsíncronas com os professores orientadores para alinhamento dos estudos,\nresolução de dúvidas e outras orientações necessárias, em datas a serem\nestabelecidas pelo coordenador local do projeto."
+ },
+ {
+  "id": "EDITAL-026",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.2.7. Serão considerados para efeito de avaliação e classificação dos(as) alunos(as)\nna etapa de Nivelamento os seguintes critérios:\na. Realização de todos os cursos obrigatórios, listados no item 5.2.2;\nb. Pontuação obtida na prova final da etapa de Nivelamento;\nc. Quantidade de cursos não obrigatórios efetivamente realizados;\nd. Pontuação por residir nas cidades elencadas no item 3.1.\n5.2.8. Os(as) alunos(as) devem seguir as instruções do sistema para a conclusão dos\ncursos, em especial a indicação de completude (100%) assinalada na barra de\ntarefas.\n5.2.8.1. Um curso é considerado realizado quando o(a) aluno(a) responde a\ntodas as questões de fixação com acerto mínimo de 50% e tenha\nrealizado todas as atividades, inclusive o vídeo introdutório existente.\n5.2.8.2. Para completar o curso, o(a) aluno(a) deverá também concluir a(s)\navaliações disponíveis ao seu final.\n5.2.9. Cada curso não obrigatório realizado gerará um acréscimo de 2,5 pontos na\npontuação final."
+ },
+ {
+  "id": "EDITAL-027",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.2.10. A nota final dos(as) alunos(as) será calculada com base na pontuação obtida\nem uma prova final online, valendo o máximo de 80 (oitenta) pontos, mais a\npontuação por curso não obrigatório (g, h, i, j, k, l, m e n) efetivamente\nrealizado, valendo até 20 (vinte) pontos, acrescida de 10 (dez) pontos para\nos(as) alunos(as) residentes nas cidades elencadas no item 3.1.\n5.2.11. A prova final online da etapa de Nivelamento em Computação Básica será\nrealizada na data e horário indicados no cronograma no item 8, sempre no\nhorário de Brasília, e versará sobre todas as disciplinas listadas no item 5.2.1.\n5.2.11.1. O Anexo VII contém orientações sobre o funcionamento da\nplataforma para a realização da prova.\n5.2.11.2. É de responsabilidade do(a) aluno(a) a disponibilização de\nequipamentos e condições para a realização da prova (energia,\nacesso à internet etc.) e, caso esses recursos não estejam\ndisponíveis no horário da prova, ela não será reagendada e o(a)\naluno(a) será desclassificado."
+ },
+ {
+  "id": "EDITAL-028",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.2.11.3. Não haverá nova data para realização da prova.\n5.2.11.4. O acesso dos(as) alunos(as) aos cursos na plataforma de EaD da\nBRISA será encerrado às 16h do dia da realização da prova.\n5.2.12. Serão considerados aprovados na etapa de Nivelamento o(a)s aluno(a)s que\nconseguirem pontuação final igual ou acima de 50% da maior nota obtida na\nturma.\n5.2.12.1. Apenas os(as) alunos(as) aprovados(as) receberão certificados de\nparticipação emitidos pela BRISA e pela UNILAB.\n5.2.13. Dentre os(as) aprovados(as) na prova online da etapa de Nivelamento, serão\nselecionados os 100 (cem) alunos(as) que obtiverem as melhores notas para\nparticiparem da prova presencial, a qual classificará os 50 melhores para a\netapa de Imersão, obedecendo aos seguintes percentuais adotados para as\ncotas:\nVagas\ntotais\nAmpla\nconcorrên\ncia\nPCDs\n(5%)\nNegros,\npardos,\nquilombolas,\nindígenas e\nciganos\n(20%)\nMulhere\ns (20%)\n45+\n(5%)\nOriundos\nCPLP\n(10%)\n100 40 5 20 20 5 10"
+ },
+ {
+  "id": "EDITAL-029",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.2.14. A aplicação das cotas será feita apenas entre os(as) candidatos(as) que\ntenham atingido nota para aprovação, conforme item 5.2.12.\n5.2.15. A relação preliminar dos(as) 100 (cem) candidatos(as) classificados(as) para\nparticiparem da prova presencial será divulgada na data estabelecida no\ncronograma do item 8.\n5.2.16. Os pedidos de recursos sobre o resultado da prova online deverão ser\nencaminhados por e-mail para suporteunilab@brisabr.com.br nas datas\nestabelecidas no cronograma do item 8.\n5.2.16.1. Os recursos apresentados devem ser acompanhados de evidências\nque comprovem o argumento ou o questionamento feito.\n5.2.16.2. Os recursos serão respondidos na data estabelecida no cronograma\ndo item 8.\n5.2.16.3. Os recursos enviados para outro endereço de e-mail, que não seja o\nexigido no item 5.2.16, não serão apreciados e serão sumariamente\ndescartados.\n5.2.17. A relação final dos(das) candidatos(as) classificados(as) para a prova\npresencial será divulgada na data estabelecida no cronograma do item 8."
+ },
+ {
+  "id": "EDITAL-030",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.2.18. A prova presencial será realizada na data e horário estipulados no\ncronograma do item 8, no campus da UNILAB, em Redenção – CE, em sala a\nser comunicada no texto da relação final das pessoas selecionadas para a\nprova presencial, e será regida pelas seguintes regras:\na) A prova presencial terá 1h (uma hora) de duração e será realizada em\nmeio impresso, com 15 questões objetivas, com pesos iguais, que\nversarão sobre o conteúdo dos 14 cursos descritos no edital;\nb) O candidato deverá comparecer ao local da prova com antecedência\nmínima de meia hora, munido de documento de identificação com foto,\ncaneta esferográfica de ponta grossa, de material transparente, com tinta\nazul ou preta;\nc) Não será permitida a entrada no local de realização da prova ao(à)\ncandidato(a) que se apresentar após o horário de início estabelecido no\ncronograma;\nd) Não será permitido aos(às) candidatos(as), sujeito à eliminação sumária\nda prova e consequente desclassificação, a consulta a qualquer tipo de\nmaterial, nem o uso de telefones celulares, relógios e pulseiras\ninteligentes, fones auriculares de qualquer natureza, canetas diferentes\nde esferográfica, ou de qualquer outro instrumento eletrônico, conforme\nas mesmas práticas adotadas nas provas presenciais de EaD e nos\nvestibulares da UNILAB.\ne) Os representantes da BRISA e da UNILAB não poderão ficar responsáveis\npela guarda de qualquer material do(a) candidato(a);\nf) São de inteira responsabilidade do(a) candidato(a) os prejuízos advindos"
+ },
+ {
+  "id": "EDITAL-031",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "do preenchimento indevido da folha de respostas;\ng) O(a) candidato(a) não poderá se ausentar da sala enquanto não tiver\nentregado a resposta das questões da prova.\n5.2.19. Os(as) candidatos(as) que não comparecerem para a realização da prova\npresencial e aqueles participantes que obtiverem nota 0 (zero) na prova não\nentrarão na classificação para a etapa de Imersão em Computação Avançada.\n5.2.20. Em hipótese alguma haverá segunda chamada, seja qual for o motivo\nalegado, tampouco será aplicada prova fora do local e horário designados\nneste edital.\n5.2.21. Não cabe recurso, de qualquer natureza, contra os resultados da prova\npresencial e da relação do(a)s candidato(a)s selecionado(a)s.\n5.2.22. Dentre os(as) candidatos(as) classificados(as) na prova presencial, serão\naprovados(as) para a etapa de Imersão os(as) 50 (cinquenta) que obtiverem\nas melhores notas, considerando-se exclusivamente a nota desta prova,\nobedecendo aos seguintes percentuais adotados para as cotas:\nVagas\ntotais\nAmpla\nconcorrên\ncia\nPCDs\n(5%)\nNegros,\npardos,\nquilombolas,\nindígenas e\nciganos\n(20%)\nMulhere\ns (20%)\n45+\n(5%)\nOriundos\nCPLP\n(10%)\n50 19 3 10 10 3 5"
+ },
+ {
+  "id": "EDITAL-032",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.2.23. A aplicação das cotas será feita apenas entre os(as) candidatos(as)\nclassificados(as) na prova presencial.\n5.2.24. A relação dos(as) candidatos(as) classificados(as) para a etapa de Imersão\nserá divulgada na data estabelecida no cronograma do item 8.\n5.2.25. Aplicam-se ainda quanto ao preenchimento de cotas, tanto na prova online\nquanto na presencial:\n5.2.25.1. Caso as vagas reservadas para cotas não sejam preenchidas em sua\ntotalidade, as remanescentes serão preenchidas por ampla\nconcorrência.\n5.2.25.2. Os(as) candidatos(as) que se candidatarem às vagas de cotas e não\nforem selecionados(as) na categoria pretendida, participarão\nnormalmente do processo seletivo, entre aquelas da ampla\nconcorrência.\n5.2.26. O critério de desempate na classificação, tanto na prova online quanto na\nprova presencial, será a data de nascimento do candidato, onde os mais\nidosos terão prioridade sobre os demais e, persistindo o empate, será a data e\nhora da inscrição, onde a prioridade é para a mais antiga, sempre respeitando\nas cotas."
+ },
+ {
+  "id": "EDITAL-033",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "5.2.27. O gabarito das questões, tanto da prova online, quanto da prova presencial,\nestará disponível para consulta pelos participantes logo após a publicação do\nrespectivo resultado.\n6. Etapa de Imersão em Computação Avançada - Execução\n6.1. Desenvolvimento das atividades\n6.1.1. Os(as) alunos(as) selecionados(as) receberão um e-mail com instruções para\nconfirmar sua participação, sendo de suma importância, entre elas, o envio dos\ndados corretos da conta bancária, o que configura a confirmação de\nparticipação na etapa de Imersão em Computação Avançada.\n6.1.1.1. A confirmação da participação deverá ser feita até a data prevista no\ncronograma do item 8.\n6.1.1.2. Caso o e-mail com as instruções não seja recebido em até 1 (um) dia\ncorrido após a publicação do resultado final, essa situação deve ser\ninformada por e-mail a suporteunilab@brisabr.com.br para que seja\nprovidenciado o reenvio.\n6.1.1.2.1 O(A) aluno(a) que não realizar a confirmação no prazo\nestabelecido no item 6.1.1.1 será desclassificado(a) por\ndesistência."
+ },
+ {
+  "id": "EDITAL-034",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "6.1.2. Após a confirmação de interesse com o envio dos dados bancários, o sistema\nliberará os contratos correspondentes para conferência e assinatura digital\npara os(as) alunos(as) que tenham cumprido as condições do item 6.1.1.\n6.1.2.1. A não assinatura dos contratos até a data final estabelecida no\ncronograma constante no item 8 será considerada como desistência e\no(a) aluno(a) perderá a vaga, sendo chamado o próximo(a) aluno(a) da\nlista de espera para a Imersão em Computação Avançada, conforme a\nordem de classificação, respeitadas as cotas.\n6.1.2.2. Nos casos em que o(a) aluno(a) tiver idade menor que 18 (dezoito)\nanos completos, na data da assinatura, o contrato de comodato deverá\nconter também a assinatura de um representante legal.\n6.1.3. A assinatura do contrato é condição indispensável para a entrega do notebook\nem comodato e o pagamento da bolsa.\n6.1.4. Poderão ser chamados novos(as) alunos(as), em casos de desistências ou\ndesligamentos do programa, até a data da análise dos resultados da avaliação\nparcial dos projetos."
+ },
+ {
+  "id": "EDITAL-035",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "6.1.4.1. Os prazos para os(as) novos(as) alunos(as) confirmarem a participação\nna etapa de Imersão, com o envio dos dados de conta bancária, e para\na assinatura do contrato serão informados quando da respectiva\nchamada.\n6.1.4.2. Após esse período, não serão mais chamados(as) alunos(as) da lista de\nespera.\n6.1.5. A etapa de Imersão é híbrida, com duração total de 480 horas, sendo realizada\nem seis meses, com as atividades presenciais desenvolvidas na UNILAB –\nCampus das Auroras, em Redenção – CE.\n6.1.6. Durante a etapa de Imersão em Computação Avançada, será desenvolvido um\nprojeto com aplicação prática, em grupo, para o qual os alunos deverão dispor\nde uma média de 20 horas semanais, em agendas a serem estabelecidas pelo\ngrupo.\n6.1.6.1. Na primeira semana dessa etapa (de segunda a sexta-feira), será dado\naos participantes um treinamento presencial em aspectos básicos\nnecessários para o sucesso no projeto, de quatro horas diárias, com\npresença obrigatória, na UNILAB – Campus das Auroras, situado em\nRedenção – CE."
+ },
+ {
+  "id": "EDITAL-036",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "6.1.6.2. O horário desse treinamento será estabelecido pela UNILAB, em função\ndas condições locais.\n6.1.6.3. Cada grupo receberá um tema de projeto para desenvolver.\n6.1.6.4. Os temas dos projetos serão escolhidos de acordo com as demandas\ndo mercado regional, definidos em conjunto pela BRISA e pela UNILAB.\n6.1.7. A divisão dos grupos será feita pela UNILAB e pela BRISA, com base no perfil\ndos(as) alunos(as) e na expectativa da empresa que propuser o projeto.\n6.1.8. Cada grupo deverá realizar semanalmente reunião presencial com o Professor\nOrientador de Projetos, na UNILAB – Campus das Auroras, em Redenção – CE,\nem dia e horário a serem estabelecidos pela coordenação do projeto.\n6.1.8.1. Caso o dia de uma das reuniões for um feriado nacional, estadual no\nCeará ou municipal em Redenção, ela deverá ser reagendada.\n6.1.8.2. É obrigatória a presença de todos(as) os(as) alunos(as) do grupo nos\nencontros presenciais agendados com o professor orientador de\nprojeto."
+ },
+ {
+  "id": "EDITAL-037",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "6.1.8.3. Na segunda falta não justificada, o(a) aluno(a) receberá uma\nadvertência.\n6.1.8.4. Na terceira falta não justificada, o(a) aluno(a) será excluído(a) do\nprograma.\n6.1.8.5. Na sexta falta, justificada ou não, o aluno será excluído do programa.\n6.1.8.6. As justificativas por ausência serão avaliadas pela coordenação local, a\nquem cabe aceitar ou não, conforme as evidências apresentadas\npelo(a) aluno(a).\n6.1.8.7. Durante a etapa de Imersão em Computação Avançada, os(as)\nalunos(as) terão apoio de Professor Orientador de Projetos.\n6.1.9. Todos os cursos estudados na etapa de Nivelamento em Computação Básica\nestarão disponíveis na plataforma EaD para que os(as) alunos(as), se\nnecessário, revejam conceitos e técnicas durante a etapa de Imersão em\nComputação Avançada.\n6.1.10. Os(as) alunos(as) selecionados(as) para a etapa de Imersão receberão bolsas\nmensais, no valor de R$ 1.500,00 (um mil e quinhentos reais), pelo prazo de 6\n(seis) meses, para custear suas despesas decorrentes dos estudos durante\nesta etapa."
+ },
+ {
+  "id": "EDITAL-038",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "6.1.10.1. Para o recebimento da bolsa, o(a) aluno(a) deverá informar um\nnúmero de conta corrente em estabelecimento bancário no Brasil,\nfeita em seu nome e com o número de CPF informado na inscrição\npara o programa, sendo vedada a utilização de conta em nome de\nterceiros.\n6.1.10.2. Para receber a bolsa na data indicada no item 6.1.10.4, o(a) aluno(a)\ndeverá assinar previamente, por meio digital, o recibo enviado por\ne-mail, no prazo máximo de 5 (cinco) dias após o seu envio, sob\npena de acumular o respectivo valor para a data de pagamento\nsubsequente.\n6.1.10.3. Em caso de problemas com e-mail ou não recebimento do recibo,\no(a) aluno(a) deverá solicitar o reenvio por mensagem a\nsuporteunilab@brisabr.com.br, no prazo mínimo de 8 (oito) dias\nantes da data prevista para o pagamento.\n6.1.10.4. A primeira bolsa será paga 30 dias após a data de início da etapa de\nImersão em Computação Avançada, estabelecida no cronograma do\nitem 8, e as subsequentes a cada intervalo de 30 dias, ou no\nprimeiro dia útil subsequente, caso a data prevista seja em fim de\nsemana ou feriado em São Paulo – SP."
+ },
+ {
+  "id": "EDITAL-039",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "6.1.11. Os(as) alunos(as) receberão um notebook, na condição de comodato, para\nque possam realizar as atividades previstas para a etapa de Imersão.\n6.1.11.1. O(A) aluno(a) deverá cuidar do notebook e devolvê-lo nas mesmas\ncondições em que lhe foi entregue.\n6.1.11.2. A cessão do notebook em comodato será regida por um contrato\nespecífico assinado entre o(a) aluno(a) e a BRISA.\n6.1.11.3. Os notebooks serão retirados e devolvidos na UNILAB – Campus das\nAuroras, situado em Redenção – CE.\n6.1.11.4. O notebook será entregue ao(à) aluno(a) na primeira semana da\netapa de Imersão em Computação Avançada, durante o período de\ntreinamento presencial.\n6.1.11.5. Ao receber o notebook, o(a) aluno(a) deverá assinar\neletronicamente o termo de entrega de equipamento, sem o qual\nnão receberá o pagamento da bolsa.\n6.1.11.6. Em qualquer situação na qual ocorra a devolução do notebook, o(a)\naluno(a) deverá dar ciência à BRISA de recebimento do termo de\ndevolução de equipamento cedido devidamente assinado."
+ },
+ {
+  "id": "EDITAL-040",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité 31",
+  "texto": "6.2. Avaliação\n6.2.1. Durante a etapa de Imersão em Computação Avançada, haverá duas avaliações\n(parcial e final) com três componentes, conforme os critérios descritos no"
+ },
+ {
+  "id": "EDITAL-041",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "Anexo VIII.\n6.2.2. As datas das apresentações dos projetos da etapa de Imersão estão\nestabelecidas no cronograma no item 8, e elas serão realizadas de forma\npresencial na UNILAB – Campus das Auroras, situado em Redenção – CE, em\nhorário a ser estabelecido pela coordenação do programa.\n6.2.3. A critério dos professores e da equipe pedagógica do projeto, e em função das\ncaracterísticas dos projetos desenvolvidos, poderá ser agendada mais de uma\napresentação para o mesmo grupo.\n6.2.4. O não comparecimento injustificado a qualquer uma dessas apresentações de\navaliação previamente agendadas implicará na reprovação do(a) aluno(a)\nausente.\n6.2.4.1. Em caso de ausência, as justificativas correspondentes serão avaliadas\npela coordenação local, conforme as evidências apresentadas pelo(a)\naluno(a).\n6.2.5. A qualquer momento, durante a etapa de Imersão em Computação Avançada,\no(a) aluno(a) que não mostrar comprometimento, participação e desempenho\ncompatíveis com seu grupo de projeto, bem como faltar com a ética e a moral\nou praticar racismo, misoginia ou homofobia, será desligado do programa."
+ },
+ {
+  "id": "EDITAL-042",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "6.2.5.1. Esse desligamento deverá ser solicitado pelo professor orientador do\nprojeto e será analisado conjuntamente pela coordenação local e pelo\nCoordenador Pedagógico do Programa.\n6.2.6. O grupo de projeto deverá depositar no repositório indicado pela BRISA, até a\ndata estipulada no cronograma do item 8, dentre outros, o documento de\nprojeto, os códigos da aplicação desenvolvida e o arquivo contendo a\napresentação na avaliação final do projeto, sob pena de sujeitar todos(as)\nos(as) alunos(as) do grupo à penalização prevista no item 6.2.7.1.\n6.2.6.1. A aceitação do conteúdo depositado no repositório deverá ser atestada\npelo professor orientador do projeto.\n6.2.7. Serão considerados aprovados na etapa de Imersão o(a)s aluno(a)s que\nobtiverem pontuação na avaliação final superior ou igual a 75% da maior\npontuação obtida na turma, conforme os critérios definidos no Anexo VIII.\n6.2.7.1. Somente terão direito a receber os certificados de conclusão da etapa\nde Imersão, bem como os demais benefícios proporcionados pelo\nprograma, os(as) alunos(as) aprovados(as) que cumprirem com todas\nas obrigações deste edital, inclusive as definidas no item 6.2.6."
+ },
+ {
+  "id": "EDITAL-043",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "7. Comunicação oficial e divulgação dos resultados\n7.1. Toda comunicação oficial do projeto, incluindo os resultados dos processos seletivos,\ntanto para a etapa de Nivelamento, quanto para a da Imersão, bem como os resultados\nda prova final da etapa de Nivelamento e listagem final com os aprovados no programa\n(etapa Imersão), será feita por intermédio da página\nhttps://residencia-tic.unilab.edu.br.\n7.2. Caso haja opção pelo uso de outras formas de comunicação complementares, como\nmídias sociais, elas não serão consideradas oficiais e seu uso não isenta o participante\nde buscar a comunicação oficial."
+ },
+ {
+  "id": "EDITAL-044",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "8. Cronograma\nO programa de Residência em TIC BRISA – UNILAB seguirá o seguinte cronograma:\nEvento Data/Período\nPeríodo de inscrição 2/9/2026 a 2/10/2026\nDivulgação da lista preliminar de candidatos(as)\nselecionados(as) para o Nivelamento em Computação Básica 5/10/2026\nPeríodo de recurso do processo de seleção para o\nNivelamento em Computação Básica 6/10/2026 a 7/10/2026\nResposta aos recursos do processo de seleção para o\nNivelamento em Computação Básica 9/10/2026\nDivulgação da lista final de candidatos(as) selecionados(as)\npara o Nivelamento em Computação Básica 13/10/2026\nConfirmação da participação pelos(as) candidatos(as)\nselecionados(as) para o Nivelamento em Computação Básica 14/10/2026 a 15/10/2026\nApresentação online da fase de Nivelamento em\nComputação Básica – 11h às 11h45, horário de Brasília 20/10/2026\nEtapa de Nivelamento em Computação Básica 20/10/2026 a 20/12/2026\nPalestra de abertura do Programa 29/10/2026\nProva final do Nivelamento em Computação Básica online –\ndas 20h às 21h, horário de Brasília 21/12/2026\nDivulgação da lista preliminar de candidatos(as)\nselecionados(as) para a prova presencial 23/12/2026\nPeríodo de recursos após divulgação da lista de\nselecionados(as) 29/12/2026 a 30/12/2026\nEvento Data/Período\nResposta aos recursos 5/1/2027\nEmissão dos certificados da etapa de Nivelamento em\nComputação Básica 12/1/2027\nDivulgação da lista final dos(as) alunos(as) selecionados(as)\npara a prova presencial 6/1/2027"
+ },
+ {
+  "id": "EDITAL-045",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "Realização da prova presencial, das 11h às 12h, horário de\nBrasília 12/1/2027\nPublicação da lista dos(as) alunos(as) selecionados(as) para a\nImersão em Computação Avançada 13/1/2027\nConfirmação por parte dos(as) alunos(as) da participação na\nImersão em Computação Avançada, com o envio dos dados\nbancários\n14/1/2027 a 15/1/2027\nAssinatura dos contratos de participação na Imersão em\nComputação Avançada 14/1/2027 a 17/1/2027\nInício Etapa de Imersão em Computação Avançada 25/1/2027\nTreinamento de Integração presencial para a Imersão em\nComputação Avançada 25/1/2027 a 29/1/2027\nDesenvolvimento dos Projetos de Imersão em Computação\nAvançada 25/1/2027 a 26/7/2027\nAvaliação parcial dos projetos – presencial 24/3/2027\nAvaliação final dos projetos e dos(as) alunos(as) – presencial 29/7/2027\nDepósito dos documentos do projeto no repositório indicado\npela BRISA 5/8/2027\nEmissão dos certificados da etapa de Imersão em\nComputação Avançada 10/8/2027"
+ },
+ {
+  "id": "EDITAL-046",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "9. Do descumprimento das regras do edital e desligamento\n9.1. O descumprimento de qualquer uma das cláusulas deste edital ou das cláusulas\ncontratuais por parte de alunos(as) selecionados(as) implicará em sua exclusão do\nprograma.\n9.2. Havendo descumprimento de contrato da fase de Imersão, será realizado um distrato\ncom o(a) aluno(a) e ele(a) deverá devolver os equipamentos e materiais oferecidos em\ntermos de comodato.\n9.2.1. Os valores já recebidos pelo(a) aluno(a) não precisarão ser devolvidos, mas os\ndemais pagamentos previstos serão interrompidos.\n9.2.2. As mesmas condições se aplicam nos casos de desligamento por decisão da\ncoordenação do programa, previsto no item 6.2.5.\n9.3. As organizações parceiras do Programa poderão, a qualquer momento, solicitar a\napresentação de documentação complementar para comprovar a veracidade das\ninformações declaradas no ato da inscrição do(a) candidato(a)."
+ },
+ {
+  "id": "EDITAL-047",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "10. Disposições gerais\n10.1. As questões não previstas em edital poderão ser revisadas a qualquer momento por\nmeio das organizações parceiras BRISA e UNILAB.\n10.2. É de responsabilidade do participante assegurar que o e-mail informado seja válido,\ne verificar se não há mensagens do programa direcionadas à caixa de SPAM.\n10.3. O(A) candidato(a), no ato da inscrição, autoriza que as informações e dados que se\nenquadrem ou não como dados sensíveis e pessoais, na forma da Lei Geral de\nProteção de Dados, Lei no 13709/2018 poderão ser utilizados pela BRISA, pela\nUNILAB e pelos parceiros envolvidos no Programa.\n10.3.1. O(A) candidato(a)/aluno(a) é o(a) único(a) responsável pelas informações\nprestadas no formulário de inscrição, durante o processo seletivo e na\nResidência em TIC BRISA – UNILAB, as quais serão utilizadas para todas as\nfinalidades que se fizerem necessárias.\n10.3.2. A ausência de veracidade das informações prestadas pelo(a)\ncandidato(a)/aluno(a) poderá implicar em sua responsabilização pessoal e\nna eliminação do Programa."
+ },
+ {
+  "id": "EDITAL-048",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "10.4. O(A) aluno(a) autoriza o compartilhamento de seus seguintes dados com futuras\nempresas parceiras interessadas na contratação de ex-alunos(as): nome, contatos,\nperfil do LinkedIn®, município de residência e formação.\n10.5. Ao realizar a inscrição, o(a) aluno(a) autoriza a divulgação, a título gratuito e livre de\nquaisquer ônus, de sua imagem e voz em vídeos e fotografias, para fins de\ndivulgação publicitária e pedagógica relacionada ao Programa, em meios físicos\ne/ou digitais, próprios ou de terceiros, incluindo sites, redes sociais e materiais\npublicitários em qualquer meio de comunicação, em ambiente nacional e\ninternacional.\n10.6. O(A) aluno(a) deve comunicar, em até 7 (sete) dias úteis, a ocorrência de quaisquer\ndas situações abaixo, através do endereço de e-mail suporteunilab@brisabr.com.br:\na. Atualização de dados pessoais;\nb. Saída do Programa, caso ocorra;\nc. Contratação por empresas, parceiras ou não do Programa;\nd. Qualquer fato que comprometa a sua disponibilidade de tempo para\nparticipação nas atividades presenciais previstas."
+ },
+ {
+  "id": "EDITAL-049",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "10.7. Ao realizar a inscrição, o(a) aluno(a) se compromete, mesmo após o término do\nprograma, a manter completa confidencialidade e sigilo sobre quaisquer dados ou\ninformações obtidas em razão dos projetos, estudos e relatórios do Programa, das\nempresas parceiras, da BRISA, da UNILAB e demais parceiros, reconhecendo que\nnão poderão ser utilizados, divulgados ou fornecidos a terceiros, salvo com expressa\nautorização, por escrito, da outra parte, sob pena de civil e criminal, por quaisquer\ndanos causados uma à outra e/ou terceiros em virtude da quebra da\nconfidencialidade e sigilo a que estão obrigadas.\n10.8. A critério exclusivo da BRISA e/ou da UNILAB, o presente edital, assim como o\ncronograma de datas, poderão sofrer alterações que serão previamente informadas\nno site https://residencia-tic.unilab.edu.br, sempre tendo em vista os critérios da\ntransparência, razoabilidade e legalidade.\n10.9. A partir da inscrição, o candidato aceita todas as regras, disposições e diretrizes\ndeste Edital, de forma irrevogável e irretratável, nada tendo a opor ou questionar."
+ },
+ {
+  "id": "EDITAL-050",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "Anexo VIII.",
+  "texto": "10.10. Todos os direitos sobre invenções, propriedade industrial e intelectual e direitos\nautorais oriundos das ações realizadas neste Projeto de Residência em TIC 16 serão\nde propriedade da BRISA, da UNILAB, dos alunos e das empresas parceiras dos\nprojetos que serão desenvolvidos."
+ },
+ {
+  "id": "EDITAL-051",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO I - Resumo do processo de inscrição",
+  "texto": "ANEXO I - Resumo do processo de inscrição\nPasso Verificação\nRequisitos/documentos necessários ✔ E-mail válido\n✔ CPF válido\n✔ Conta ativa no LinkedIn® válida\n✔ Diploma de graduação ou atestado de\nmatrícula no semestre em andamento\nna área de ciências exatas (cursando ou\ngraduado), ou\n✔ Diploma ou certificado de conclusão do\ncurso técnico de nível médio na área de\nciências exatas.\nCadastro ✔ Cadastrar, usando seu e-mail, por\nacesso a\nhttps://inscricoesrestic.brisabr.com.br/,\npara receber um código.\nRecebeu código por e-mail ✔ Usar o código e completar o\npreenchimento das informações\nPreencheu informações de cadastro ✔ Continuar a inscrição em\nhttps://inscricoesrestic.brisabr.com.br/,\nno programa UNILAB2026.1, usando o\ne-mail e a senha cadastrada\n✔ Responder a todas as questões do\nquestionário de inscrição, revisar as\ninformações preenchidas\nEnvio dos documentos obrigatórios ✔ Enviar os documentos obrigatórios,\nincluindo autodeclaração de residência\n(Anexo VI), e se for o caso, a\ndocumentação de cota (Anexos V e IX)\nAcompanhamento da inscrição ✔ Acompanhar sempre o e-mail, pois\npode haver comunicações no período\nPasso Verificação\nde inscrições\n✔ Aguardar prazo final das inscrições\nInscrições finalizadas ✔ Acompanhar, pelo e-mail, a possível\nnotificação de aprovação\n✔ Verificar lista de selecionados na página\ndo Projeto\nCaso selecionado(a) ✔ Confirmar a participação por meio do\nlink enviado por e-mail, conforme\norientação do edital\n✔ Acompanhar as informações sobre o"
+ },
+ {
+  "id": "EDITAL-052",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO I - Resumo do processo de inscrição",
+  "texto": "início da capacitação\n✔ Acessar a plataforma de estudos on-line\npor meio do login e senha recebidos no\ne-mail cadastrado"
+ },
+ {
+  "id": "EDITAL-053",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO II - Documentos necessários para inscrição",
+  "texto": "ANEXO II - Documentos necessários para inscrição\n1. Comprovação de escolaridade:\n● Diploma ou certificado de conclusão de curso superior ou técnico de nível\nmédio na área de ciências exatas;\n● Atestado de matrícula que comprove a matrícula em curso superior na área de\nciências exatas no semestre em andamento e contenha nome do(a) aluno(a), da\ninstituição de ensino e do curso em que está matriculado.\n2. Documento de identidade:\n● Documento válido como identificação em território brasileiro, com foto e\nnome do(a) candidato(a), copiado integralmente (frente e verso)."
+ },
+ {
+  "id": "EDITAL-054",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "3. CPF:",
+  "texto": "3. CPF:\n● CPF emitido pela Secretaria da Receita Federal;\n● Desnecessário, caso o documento de identidade contenha o número de CPF.\n4. Autodeclaração de residência:\n● Autodeclaração assinada de residência no endereço completo registrado na\ninscrição, conforme modelo no Anexo VI.\n● Não serão aceitos outros comprovantes, como contas de energia, telefone e\nsimilares.\n5. Comprovação de cota, se for o caso:\n● Declaração assinada pelo candidato(a) inscrito na cota de negros, pardos,\nquilombolas, indígenas ou ciganos, conforme modelo no Anexo V;\n● Laudo médico que comprove a situação de deficiência ou neurodivergência;\nObservação: Os documentos fornecidos devem estar de acordo com as informações prestadas\nno preenchimento do formulário de inscrição."
+ },
+ {
+  "id": "EDITAL-055",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO III - Orientação para a inscrição no Programa Residência",
+  "texto": "ANEXO III - Orientação para a inscrição no Programa Residência\nem TIC\nPrimeiro Acesso:\n1. Para se inscrever, o candidato deve realizar o primeiro acesso ao link\nhttps://inscricoesrestic.brisabr.com.br/ e se cadastrar, por meio do botão\nCADASTRAR-SE.\n2. O(A) candidato(a) deve informar um endereço de e-mail válido para receber todas as\ncomunicações formais.\n3. Após a indicação de e-mail e escolha de senha, ao pressionar o botão ENVIAR CÓDIGO\nserá enviado um e-mail de validação, com o código a ser usado para dar sequência à\ninscrição.\n4. O(A) candidato(a) deverá informar o código recebido por e-mail e completar o\npreenchimento das informações iniciais\nInscrição:\n1. Depois de concluído o cadastro, deverá fazer acesso ao sistema,\nhttps://inscricoesrestic.brisabr.com.br/, com uso do e-mail e da senha cadastrada para\ndar sequência ao processo de inscrição\n2. O início do processo de inscrição é feito com a escolha do programa “UNILAB2026.1”,\nque estará disponível na tela inicial (com nome do programa, datas etc.)."
+ },
+ {
+  "id": "EDITAL-056",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO III - Orientação para a inscrição no Programa Residência",
+  "texto": "3. Na página “UNILAB2026.1”, o candidato deverá clicar no botão INSCREVA-SE.\n4. Em seguida, será exibida uma tela de DADOS CADASTRAIS. Após completar todas as\ninformações, o(a) candidato(a) poderá avançar, clicando no botão PRÓXIMO.\n5. Em seguida, será exibida uma tela LISTA DE INSCRIÇÃO, na qual o(a) candidato(a)\ndeverá optar pelo tipo de inscrição – Ampla Concorrência, PCD, 45+, Mulheres, Negros/\nPardos/Quilombolas/Indígenas/Ciganos ou alunos(as) internacionais oriundos(as) da\nComunidade dos Países de Língua Portuguesa (CPLP).\n6. Na próxima tela, será exibido um QUESTIONÁRIO, e o candidato deverá responder às\nquestões.\n7. Após o passo 6, será apresentada a tela de confirmação dos dados, para que o(a)\ncandidato(a) verifique as informações prestadas. Caso haja alguma informação\nincorreta, o(a) candidato(a) deverá retroceder à tela correspondente e corrigir a\ninformação:\n7.1. Caso todas as informações estejam corretas, o(a) candidato(a) precisará dar aceite\nno termo de uso, política de privacidade e veracidade das informações e, por fim,\nclicar no botão ENVIAR."
+ },
+ {
+  "id": "EDITAL-057",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO III - Orientação para a inscrição no Programa Residência",
+  "texto": "8. Na sequência, será apresentada a tela DOCUMENTOS, na qual será solicitado o envio\ndigitalizado dos documentos necessários (ver Anexo II).\n8.1. Para cada documento anexado, é necessário clicar em ENVIAR e verificar se é\nexibida a situação “Em análise”.\n8.2. Caso o documento de identidade já contenha o número do CPF, não é necessário\nenviar o CPF.\n8.3. Os documentos devem ser completos, com todas as suas partes digitalizadas,\nfrente e verso.\n8.4. A ausência de upload, digitalização ilegível ou incompleta de qualquer documento\nrequerido ou documento incorreto implicará na desclassificação do(a)\ncandidato(a).\n8.5. Após ENVIAR todos os documentos obrigatórios, será exibida na tela a\nconfirmação da inscrição do candidato(a).\nObservações:\n1. Durante o prazo aberto para inscrições, o(a) candidato(a) poderá substituir\ndocumentos enviados e que tenham sido rejeitados durante o processo de inscrição;"
+ },
+ {
+  "id": "EDITAL-058",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO III - Orientação para a inscrição no Programa Residência",
+  "texto": "1.1. Recebida a mensagem de rejeição de um documento, o(a) candidato(a) poderá\nsubstituir o documento, respeitado o prazo final das inscrições;\n2. Caso haja interesse em substituir um documento não rejeitado, o(a) candidato(a)\ndeverá solicitar sua rejeição, em mensagem a ser enviada a\nsuporteunilab@brisabr.com.br, para posteriormente fazer a substituição, a partir da\nconfirmação da rejeição."
+ },
+ {
+  "id": "EDITAL-059",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IV - Tipologias de deficiências elegíveis para pessoas",
+  "texto": "ANEXO IV - Tipologias de deficiências elegíveis para pessoas\ncom deficiência ou neurodivergentes\n1. Deficiência Física: pessoa com alteração completa ou parcial de um ou mais segmentos\ndo corpo humano, causada por alteração no sistema musculoesquelético;\n2. Deficiência Auditiva: pessoa com perda bilateral, parcial ou total, de quarenta e um\ndecibéis (dB) ou mais, aferida por audiograma nas frequências de 500 Hz, 1.000 Hz,\n2.000 Hz e 3.000 Hz;\n3. Deficiência Visual: pessoa cega, com acuidade visual igual ou menor que 0,05 no\nmelhor olho, após a melhor correção óptica; ou pessoa com baixa visão, que apresenta\nacuidade visual entre 0,3 e 0,05 no melhor olho, após a melhor correção óptica; ou\nainda pessoa com campo visual inferior a 20 graus;\n4. Deficiência Intelectual: pessoa com distúrbio do desenvolvimento neurológico, com\nlimitações associadas a duas ou mais áreas de habilidades adaptativas;"
+ },
+ {
+  "id": "EDITAL-060",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IV - Tipologias de deficiências elegíveis para pessoas",
+  "texto": "5. Deficiência Múltipla: Pessoa com associação de duas ou mais deficiências que se\nenquadram nas tipologias acima."
+ },
+ {
+  "id": "EDITAL-061",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO V - Modelo de autodeclaração para cota Negro, Pardo,",
+  "texto": "ANEXO V - Modelo de autodeclaração para cota Negro, Pardo,\nQuilombola, Indígena ou Cigano\nAUTODECLARAÇÃO ÉTNICO-RACIAL\n[nome], [nacionalidade], [estado civil], [profissão], inscrito(a) no CPF sob o nº [informar] e no\nRG [ou RNE - Registro Nacional de Estrangeiro/Identidade Funcional/Carteira de Trabalho e\nPrevidência Social (CTPS)/Carteira Nacional de Habilitação (CNH)/Passaporte] nº_____,\ndocumento expedido por _________________, residente e domiciliado(a) a [endereço],\ndeclaro ser de cor preta/parda ou quilombola ou indígena ou cigano e assumo a opção de\nconcorrer às vagas por meio do Sistema de Cotas para\nnegros(as)/pardos(as)/quilombolas/indígenas/ciganos, de acordo com os critérios do edital do\nProjeto Residência em TIC e com os critérios e procedimentos adotados pela legislação\nbrasileira.\nAs informações prestadas nesta declaração são de minha inteira responsabilidade e estou\nciente de que poderei responder criminalmente no caso de falsidade.\n[Município]/[UF], __/__/____.\n[assinatura]"
+ },
+ {
+  "id": "EDITAL-062",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO VI - Modelo de autodeclaração de residência",
+  "texto": "ANEXO VI - Modelo de autodeclaração de residência\nAUTODECLARAÇÃO DE RESIDÊNCIA\nEu, [nome], [estado civil atual], [nacionalidade], portador(a) da Cédula de Identidade (RG) [ou\nRNE - Registro Nacional de Estrangeiro/Identidade Funcional/Carteira de Trabalho e\nPrevidência Social (CTPS)/Carteira Nacional de Habilitação (CNH)/Passaporte] nº\n_________________, documento expedido por _________________, inscrito(a) no CPF sob o\nnº _________________, DECLARO, para os devidos fins de comprovação de residência, sob as\npenas da Lei (art. 2º da Lei 7.115/83) que sou residente e domiciliado(a) no endereço:\nRua: Número:\nComplemento: Bairro: CEP:\nCidade: Estado:\nEstou ciente de que, comprovada a falsidade desta declaração, estarei sujeito(a) às penas\nprevistas no Art. 299 do Código Penal Brasileiro.\n[Município]/[UF], __/__/____.\n[assinatura]"
+ },
+ {
+  "id": "EDITAL-063",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO VII - Orientação para a realização da prova final online",
+  "texto": "ANEXO VII - Orientação para a realização da prova final online\nda Etapa de Nivelamento em Computação Avançada\n1. A prova será realizada no próprio ambiente virtual de aprendizado, por meio do curso\n“PROVA”, que estará disponível exclusivamente na data e no horário estabelecidos para\nsua realização, conforme especificado no cronograma no item 8 do edital.\n2. A prova será composta por questões objetivas de múltipla escolha e terá duração de 1\n(uma) hora.\n3. A prova poderá ter questões com pesos diferentes, conforme o grau de dificuldade.\n4. As questões serão respondidas em ordem sequencial, não sendo permitido retornar a\nquestões anteriores após terem sido respondidas ou não.\n5. Até o prazo final da prova, havendo preenchimento total ou parcial das questões, o(a)\naluno(a) deverá acionar o botão ENVIAR.\n6. Se não for acionado o botão ENVIAR da prova e o tempo se encerrar, a prova será\nencerrada e levada para avaliação no estado em que se encontrar, situação em que não\ncaberá direito a recurso."
+ },
+ {
+  "id": "EDITAL-064",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO VIII - Critérios de Avaliação da Etapa de Imersão em",
+  "texto": "ANEXO VIII - Critérios de Avaliação da Etapa de Imersão em\nComputação Avançada\nDurante a etapa de Imersão em Computação Avançada, haverá duas avaliações (parcial e final)\ncom três componentes, conforme os seguintes critérios:\n1. Nota do Grupo do Projeto (NG) realizado – a banca, formada pelo professor orientador, um\nrepresentante da BRISA, um representante do cliente que sugeriu o tema e possíveis\nconvidados, assistirá à apresentação do grupo sobre o projeto e fará uma avaliação dos\nseguintes critérios (com peso de 35%):\na. Entendimento do problema apresentado;\nb. Estágio da solução apresentada;\nc. Complexidade da solução;\nd. Escalabilidade;\ne. Demonstração dos resultados;\nf. Qualidade da apresentação;\ng. Qualidade das respostas.\n2. Nota de Participação (NP) – nesta nota, é avaliado o grau de engajamento dos participantes\ndos grupos, em que cada aluno(a) avaliará, de forma sigilosa, seus colegas de grupo (com\npeso de 20%), com notas nos seguintes aspectos:\na. Colaboração;\nb. Empatia;\nc. Respeito;\nd. Liberdade."
+ },
+ {
+  "id": "EDITAL-065",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO VIII - Critérios de Avaliação da Etapa de Imersão em",
+  "texto": "2.1. A(o) aluno(a) que não entregar a nota de avaliação dos seus colegas de grupo no\nprazo estipulado pelo coordenador pedagógico do programa, será atribuído 0 (zero)\nna sua Nota de Participação (NP).\n3. Nota de Comportamento e Desempenho (NC) desenvolvidos no curso, feita pelo\nprofessor-orientador da turma, de acordo com os seguintes indicadores (com peso de\n45%):\na. Produção técnica: quantidade de código publicado no GitHub ou similar;\nb. Produção técnica: qualidade do código publicado no GitHub ou similar;\nc. Proatividade: habilidade de se antecipar a demandas ou problemas;\nd. Comunicação: habilidade de se fazer entender e de entender as expressões\ndos outros;\ne. Responsabilidade: cumprimento de prazos e de compromissos assumidos\nante terceiros;\nf. Autoestudo: capacidade de aprender conteúdos novos sem a necessidade\nde explicações detalhadas do professor ou tutor;\ng. Trabalho em equipe: habilidade de trabalho com várias pessoas em um\nprojeto conjunto."
+ },
+ {
+  "id": "EDITAL-066",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO VIII - Critérios de Avaliação da Etapa de Imersão em",
+  "texto": "4. Em cada avaliação, a nota do(a) aluno(a) será a soma ponderada dos pontos obtidos nas\ntrês dimensões de avaliação (NG*35%+NP*20%+NC*45%).\n5. A nota final de cada aluno(a) contemplará a avaliação parcial (com peso um) e a avaliação\nfinal (com peso dois). O resultado de cada avaliação será informado a cada aluno(a)\nindividualmente, não cabendo recurso.\n6. Os(as) alunos(as) com pontuação final maior ou igual a 75% da maior pontuação\nconseguida na turma serão considerados aprovados na etapa de Imersão em Computação\nAvançada."
+ },
+ {
+  "id": "EDITAL-067",
+  "documento": "Edital Residência em TIC Unilab/BRISA 2026",
+  "doc_id": "EDITAL",
+  "data": "2026-09",
+  "vigencia": "Edital original; datas e cláusulas 5.2.13 a 5.2.15 foram alteradas em 22/12/2026",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20Residencia%20em%20TIC%20UNILAB%20BRISA%202026.pdf",
+  "secao": "ANEXO IX - Municípios do Maciço de Baturité",
+  "texto": "ANEXO IX - Municípios do Maciço de Baturité\n1. Redenção\n2. Acarape\n3. Aracoiaba\n4. Aratuba\n5. Barreira\n6. Baturité\n7. Capistrano\n8. Guaramiranga\n9. Itapiúna\n10. Mulungu\n11. Ocara\n12. Pacoti\n13. Palmácia"
+ },
+ {
+  "id": "ALTERACAO-001",
+  "documento": "Alteração do cronograma e de cláusulas do edital",
+  "doc_id": "ALTERACAO",
+  "data": "2026-12-22",
+  "vigencia": "Vigente; prevalece sobre o edital original",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20UNILAB_t1_alt.%20cronograma_v1%200.pdf",
+  "secao": "Abertura",
+  "texto": "ALTERAÇÕES DE DATA DE PROVA ONLINE E\nCLÁUSULAS DO\nEDITAL DO PROCESSO DE SELEÇÃO\nPrograma de Residência em TIC 16\nBRISA – UNILAB\nExecutora: Parceira:\nRedenção, 22 de dezembro de 2026\nCONSIDERANDO:\na. A ocorrência de problemas técnicos que impediram a realização da prova online na data\ne hora anteriormente agendadas;\nb. A conveniência de não prejudicar os(as) alunos(as) da capacitação e oferecer alternativa\nadequada para a realização da prova;\nUNILAB E BRISA, DE COMUM ACORDO, CONFORME ITEM 10.8 DO EDITAL, DECIDEM:\n1. Alterar o cronograma constante do Edital do Programa Residência em TIC 16 publicado\nno dia 2 de setembro de 2026, em que a data da prova fina online do Nivelamento em\nComputação Básica, anteriormente prevista para o dia 21/12/2026, passa a ser no dia\n28/12/2026, com mudanças também nas datas de publicação do resultado, a ocorrer no\ndia 30/12/2026, da interposição de recursos, que passará a ser no período de 4 a\n5/1/2027, e na publicação da lista de convocados para a prova presencial, a ocorrer no\ndia 7/1/2027;"
+ },
+ {
+  "id": "ALTERACAO-002",
+  "documento": "Alteração do cronograma e de cláusulas do edital",
+  "doc_id": "ALTERACAO",
+  "data": "2026-12-22",
+  "vigencia": "Vigente; prevalece sobre o edital original",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20UNILAB_t1_alt.%20cronograma_v1%200.pdf",
+  "secao": "Abertura",
+  "texto": "2. Alterar as cláusulas 5.2.13 e 5.2.15 do edital publicado e revogar a cláusula 5.2.14, para\nque todos os alunos aprovados na prova online estejam habilitados a fazer a prova\npresencial;\n3. Ficam mantidas todas as demais cláusulas, datas e prazos constantes do edital;\n4. Com essas alterações, as cláusulas de 5.2.13 a 5.2.15 passarão a ter a seguinte redação:\n‘5.2.13. Os(as) aprovados(as) na prova online da etapa de Nivelamento estarão\nhabilitados a participar da prova presencial, a qual classificará os 50 melhores para a etapa\nde Imersão.\n‘5.2.14. (Revogada)\n‘5.2.15. A relação preliminar dos(as) candidatos(as) classificados(as) para participarem\nda prova presencial será divulgada na data estabelecida no cronograma do item 8.’"
+ },
+ {
+  "id": "ALTERACAO-003",
+  "documento": "Alteração do cronograma e de cláusulas do edital",
+  "doc_id": "ALTERACAO",
+  "data": "2026-12-22",
+  "vigencia": "Vigente; prevalece sobre o edital original",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20UNILAB_t1_alt.%20cronograma_v1%200.pdf",
+  "secao": "Abertura",
+  "texto": "5. O cronograma completo do Edital passa a ser o constante da tabela a seguir:\nEvento Data/Período\nPeríodo de inscrição 2/9/2026 a 2/10/2026\nDivulgação da lista preliminar de candidatos(as)\nselecionados(as) para o Nivelamento em Computação\nBásica\n5/10/2026\nPeríodo de recurso do processo de seleção para o\nNivelamento em Computação Básica 6/10/2026 a 7/10/2026\nResposta aos recursos do processo de seleção para o\nNivelamento em Computação Básica 9/10/2026\nDivulgação da lista final de candidatos(as) selecionados(as)\npara o Nivelamento em Computação Básica 13/10/2026\nConfirmação da participação pelos(as) candidatos(as)\nselecionados(as) para o Nivelamento em Computação\nBásica\n14/10/2026 a 15/10/2026\nApresentação online da fase de Nivelamento em\nComputação Básica – 11h às 11h45, horário de Brasília 20/10/2026\nEtapa de Nivelamento em Computação Básica 20/10/2026 a 20/12/2026\nPalestra de abertura do Programa 29/10/2026\nProva final do Nivelamento em Computação Básica online\n– das 20h às 21h, horário de Brasília 28/12/2026\nDivulgação da lista preliminar de candidatos(as)\nselecionados(as) para a prova presencial 30/12/2026\nPeríodo de recursos após divulgação da lista de\nselecionados(as) 4/1/2027 a 5/1/2027\nResposta aos recursos 6/1/2027\nDivulgação da lista final dos(as) alunos(as) selecionados(as)\npara a prova presencial 7/1/2027\nRealização da prova presencial, das 11h às 12h, horário de\nBrasília 12/1/2027\nEvento Data/Período\nEmissão dos certificados da etapa de Nivelamento em"
+ },
+ {
+  "id": "ALTERACAO-004",
+  "documento": "Alteração do cronograma e de cláusulas do edital",
+  "doc_id": "ALTERACAO",
+  "data": "2026-12-22",
+  "vigencia": "Vigente; prevalece sobre o edital original",
+  "url": "https://residencia-tic.unilab.edu.br/wp-content/uploads/static-landing/edital/Edital%20UNILAB_t1_alt.%20cronograma_v1%200.pdf",
+  "secao": "Abertura",
+  "texto": "Computação Básica 12/1/2027\nPublicação da lista dos(as) alunos(as) selecionados(as) para\na Imersão em Computação Avançada 13/1/2027\nConfirmação por parte dos(as) alunos(as) da participação\nna Imersão em Computação Avançada, com o envio dos\ndados bancários\n14/1/2027 a 15/1/2027\nAssinatura dos contratos de participação na Imersão em\nComputação Avançada 14/1/2027 a 17/1/2027\nInício Etapa de Imersão em Computação Avançada 25/1/2027\nTreinamento de Integração presencial para a Imersão em\nComputação Avançada 25/1/2027 a 29/1/2027\nDesenvolvimento dos Projetos de Imersão em Computação\nAvançada 25/1/2027 a 26/7/2027\nAvaliação parcial dos projetos – presencial 24/3/2027\nAvaliação final dos projetos e dos(as) alunos(as) –\npresencial 29/7/2027\nDepósito dos documentos do projeto no repositório\nindicado pela BRISA 5/8/2027\nEmissão dos certificados da etapa de Imersão em\nComputação Avançada 10/8/2027"
+ },
+ {
+  "id": "SITE-001",
+  "documento": "Página do programa: perguntas frequentes e cronograma",
+  "doc_id": "SITE",
+  "data": "2026-12-22",
+  "vigencia": "Conteúdo da página na data da coleta",
+  "url": "https://residencia-tic.unilab.edu.br/",
+  "secao": "Abertura",
+  "texto": "Residência em TIC | Unilab + IEDS + BRISA Pular para o conteúdo\nResidência em TIC\nConecte-se ao futuro da tecnologia. Uma oportunidade única de ingressar no mercado de TIC com experiência\nprática, bolsa mensal e notebook.\nBaixe o edital (PDF, abre em nova aba)\nAlteração do cronograma e de cláusulas do edital (22/12/2026) (PDF, abre em nova aba)\n(abre em nova aba) (abre em nova aba) (abre em nova aba)"
+ },
+ {
+  "id": "SITE-002",
+  "documento": "Página do programa: perguntas frequentes e cronograma",
+  "doc_id": "SITE",
+  "data": "2026-12-22",
+  "vigencia": "Conteúdo da página na data da coleta",
+  "url": "https://residencia-tic.unilab.edu.br/",
+  "secao": "Cronograma",
+  "texto": "Cronograma\nConfira as datas importantes do programa.\nEtapa | Período\nPeríodo de inscrição | 2/9/2026 a 2/10/2026\nLista preliminar de selecionados\n(Nivelamento) | 5/10/2026\nLista final de selecionados\n(Nivelamento) | 13/10/2026\nEtapa de Nivelamento (EAD) | 20/10/2026 a 20/12/2026\nPalestra de Abertura do Programa | 29/10/2026\nProva final do Nivelamento\n(online) | 28/12/2026 (20h–21h)\nLista preliminar de selecionados para a\nprova presencial | 30/12/2026\nLista final de selecionados para a prova\npresencial | 7/1/2027\nProva presencial | 12/1/2027 (11h–12h)\nLista dos selecionados para Imersão | 13/1/2027\nInício da Etapa de Imersão | 25/1/2027\nAvaliação final dos projetos | 29/7/2027"
+ },
+ {
+  "id": "SITE-003",
+  "documento": "Página do programa: perguntas frequentes e cronograma",
+  "doc_id": "SITE",
+  "data": "2026-12-22",
+  "vigencia": "Conteúdo da página na data da coleta",
+  "url": "https://residencia-tic.unilab.edu.br/",
+  "secao": "Perguntas Frequentes",
+  "texto": "Perguntas Frequentes\nTire suas dúvidas sobre o programa.\nQuem pode participar da residência?\nSão elegíveis candidatos residentes preferencialmente em Redenção e nos municípios do Maciço do\nBaturité, que sejam graduados ou graduandos em ciências exatas ou formados em cursos técnicos de\nnível médio em ciências exatas. É necessário informar conta ativa no LinkedIn® e CPF válido (uma\ninscrição por pessoa). Existem vagas reservadas: PCD (5%),\nNegros/ Pardos/ Quilombolas/ Indígenas/ Ciganos (20%), Mulheres (20%), 45+ (5%) e CPLP (10%).\nQuais os horários das aulas?\nAs aulas da etapa de Nivelamento são realizadas online de forma assíncrona (20/10 a 20/12/2026), com\ndedicação recomendada de 2h diárias. Já na etapa de Imersão, as atividades são presenciais na UNILAB\n(Campus das Auroras, Redenção–CE), com reuniões semanais obrigatórias com o professor orientador e\ndedicação de 20h/semana.\nPosso acumular a bolsa com outra fonte de renda?\nO programa não impede o acúmulo da bolsa com outra fonte de renda. Porém, na etapa de Imersão é\nobrigatória dedicação de 20h/semana (480h ao total), incluindo presenças obrigatórias em reuniões\nsemanais com o professor orientador e nas avaliações presenciais. Se você tiver outra bolsa,\nverifique se é permitido o acúmulo de bolsas e se você conseguirá cumprir a carga horária do\nprograma."
+ },
+ {
+  "id": "SITE-004",
+  "documento": "Página do programa: perguntas frequentes e cronograma",
+  "doc_id": "SITE",
+  "data": "2026-12-22",
+  "vigencia": "Conteúdo da página na data da coleta",
+  "url": "https://residencia-tic.unilab.edu.br/",
+  "secao": "Perguntas Frequentes",
+  "texto": "É necessário ter notebook próprio?\nNa etapa de Nivelamento (EAD), é necessário ter acesso a um computador com internet para realizar os\ncursos e a prova online. Para a etapa de Imersão, os 50 alunos selecionados recebem um notebook em\ncomodato pela BRISA na primeira semana do programa.\nQual o valor da bolsa?\nOs 50 alunos selecionados para a etapa de Imersão recebem uma bolsa mensal de R$ 1.500,00 (um mil\nquinhentos reais) durante 6 meses. A primeira bolsa é paga 30 dias após o início da Imersão, e as\nsubsequentes a cada 30 dias. É necessário informar conta corrente própria no Brasil.\nQuais documentos são necessários para a inscrição?\nSão necessários: comprovação de escolaridade (diploma/certificado de conclusão ou\natestado de matrícula em curso de ciências exatas no semestre em andamento), documento de\nidentidade (frente e verso), CPF (caso não conste no RG), autodeclaração de residência (conforme modelo do Anexo VI do edital) e, se for o\ncaso, comprovação de cota (autodeclaração étnico-racial ou laudo médico para\nPCD/neurodivergentes).\nParceiros\nUma iniciativa construída em parceria com instituições comprometidas com a educação e a tecnologia.\nRealização\n(abre em nova aba)\n(abre em nova aba)\n(abre em nova aba)\nApoio\n(abre em nova aba)\n(abre em nova aba)"
+ }
+]

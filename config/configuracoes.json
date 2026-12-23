@@ -1,0 +1,37 @@
+{
+  "modelo": "gemini-3.5-flash-lite",
+  "modelo_embeddings": "gemini-embedding-2",
+  "dimensao_embeddings": 768,
+  "parametros_comuns": {
+    "max_output_tokens": 1024,
+    "thinking_level": "minimal"
+  },
+  "execucao": {
+    "timeout_segundos": 60,
+    "max_tentativas": 3,
+    "espera_entre_chamadas_segundos": 5,
+    "max_caracteres_pergunta": 1000
+  },
+  "recuperacao": {
+    "top_k": 5,
+    "score_minimo": 0.45
+  },
+  "particionamento": {
+    "tamanho_alvo": 900,
+    "tamanho_maximo": 1500,
+    "tamanho_maximo_tabela": 3000
+  },
+  "configuracao_recomendada": "B",
+  "configuracoes": {
+    "A": {
+      "nome": "Linha de base: resposta livre",
+      "formato": "livre",
+      "prompt_formato": "prompts/formato_livre_v1.md"
+    },
+    "B": {
+      "nome": "Resposta estruturada (JSON com schema)",
+      "formato": "estruturado",
+      "prompt_formato": "prompts/formato_estruturado_v1.md"
+    }
+  }
+}
