@@ -6,6 +6,8 @@
 - [ ] README com link do relatório e do vídeo
 - [ ] Nenhum `[PREENCHER]` restante (`git grep PREENCHER -- README.md RELATORIO_EXECUCAO.md corpus`)
 - [ ] Gabaritos conferidos nos documentos
+- [ ] `configuracao_recomendada` definida só depois dos resultados de A e B
+- [ ] Modelo registrado é o mesmo em todos os experimentos obrigatórios
 - [ ] Configurações com mesmos casos, critérios e prompts equivalentes
 - [ ] 3 casos x 3 repetições em cada comparação final
 - [ ] Pelo menos 4 casos sem e com RAG

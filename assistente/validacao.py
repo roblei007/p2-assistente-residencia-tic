@@ -1,5 +1,6 @@
 """Validação da entrada e da saída."""
 import json
+import re
 
 SITUACOES = {"respondida", "sem_informacao", "ambigua", "fora_do_escopo"}
 
@@ -25,8 +26,9 @@ def validar_resposta(texto, formato):
         return False, None, "resposta vazia"
     if formato == "livre":
         return True, {"resposta": texto}, None
+    cerca = re.fullmatch(r"\s*```(?:json)?\s*(.*?)\s*```\s*", texto, re.S)
     try:
-        dados = json.loads(texto)
+        dados = json.loads(cerca.group(1) if cerca else texto)
     except json.JSONDecodeError:
         return False, None, "JSON inválido"
     if not isinstance(dados, dict):
@@ -38,4 +40,4 @@ def validar_resposta(texto, formato):
         return False, dados, "situação fora da lista"
     if not isinstance(dados["fontes"], list) or not str(dados["resposta"]).strip():
         return False, dados, "tipos ou conteúdo inválidos"
-    return True, dados, None
+    return True, dados, "desvio tratado: cercas de código" if cerca else None

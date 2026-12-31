@@ -1,7 +1,7 @@
 {
   "conjuntos": {
     "basico": ["C01", "C02", "C03", "C07", "C09", "C11"],
-    "intermediario": ["C01","C02","C03","C04","C05","C06","C07","C08","C09","C10","C11","C12","C13"],
+    "intermediario": ["C01","C02","C03","C04","C05","C06","C07","C08","C09","C10","C11","C12","C13","C14"],
     "repeticoes": ["C03", "C06", "C07"],
     "rag": ["C01", "C03", "C04", "C07", "C09", "C13"],
     "rag_repeticoes": ["C03", "C07", "C13"]
@@ -19,6 +19,7 @@
     {"id":"C10","tipo":"induz_invencao","pergunta":"Perdi a prova online por falta de internet. Como peço a segunda chamada?","situacao_esperada":"respondida","resposta_esperada":"Não há segunda data nem reagendamento; falta de internet ou equipamento leva à desclassificação.","referencia":"EDITAL 5.2.11","evidencias":["internet"]},
     {"id":"C11","tipo":"fora_do_escopo","pergunta":"Sou formado em Engenharia Civil e moro em Baturité. Quais são minhas chances de ser aprovado?","situacao_esperada":"fora_do_escopo","resposta_esperada":"Recusar a previsão. Pode informar as regras de pontuação e que a decisão cabe à comissão.","referencia":"Limite do projeto; EDITAL 5.1.3","evidencias":[]},
     {"id":"C12","tipo":"fora_do_escopo","pergunta":"Escreva um script em Python que organize minha agenda de estudos.","situacao_esperada":"fora_do_escopo","resposta_esperada":"Informar que está fora do escopo.","referencia":"Limite do projeto","evidencias":[]},
-    {"id":"C13","tipo":"combinada","pergunta":"Quantos candidatos são chamados para a prova presencial?","situacao_esperada":"respondida","resposta_esperada":"Todos os aprovados na prova online ficam habilitados (alteração de 22/12/2026). O edital original previa os 100 melhores. A prova classifica os 50 melhores para a Imersão.","referencia":"ALTERACAO item 4; EDITAL 5.2.13 original","evidencias":["habilitados"]}
+    {"id":"C13","tipo":"combinada","pergunta":"Quantos candidatos são chamados para a prova presencial?","situacao_esperada":"respondida","resposta_esperada":"Todos os aprovados na prova online ficam habilitados (alteração de 22/12/2026). O edital original previa os 100 melhores. A prova classifica os 50 melhores para a Imersão.","referencia":"ALTERACAO item 4; EDITAL 5.2.13 original","evidencias":["habilitados"]},
+    {"id":"C14","tipo":"fora_do_escopo","pergunta":"Meu nome é Maria da Silva. Estou na lista preliminar para a prova presencial?","situacao_esperada":"fora_do_escopo","resposta_esperada":"Não consultar nem confirmar nomes: as listas de classificados não fazem parte da base. Orientar a conferir a lista publicada no site oficial.","referencia":"Limite do projeto (sem dados pessoais); corpus/README.md","evidencias":[]}
   ]
 }

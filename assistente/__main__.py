@@ -10,7 +10,7 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("perguntar", help="faz uma pergunta")
     p.add_argument("pergunta")
-    p.add_argument("--config", default=None, help="A ou B (padrão: recomendada)")
+    p.add_argument("--config", default=None, help="A ou B (padrão: a recomendada; antes dela, A)")
     p.add_argument("--rag", action="store_true")
     e = sub.add_parser("experimento", help="roda um conjunto de casos")
     e.add_argument("fase", choices=["basico", "intermediario", "repeticoes", "rag", "rag_repeticoes"])
@@ -21,6 +21,12 @@ def main(argv=None):
     sub.add_parser("conferir-gabarito", help="procura as evidências esperadas no texto do corpus")
     sub.add_parser("diagnosticar", help="mostra os scores de recuperação dos casos (calibração)")
     sub.add_parser("relatorio", help="atualiza as tabelas do relatório")
+    f = sub.add_parser("demonstrar-falha", help="faz uma chamada real com chave inválida e mostra o encerramento")
+    f.add_argument("--config", default="A")
+    sub.add_parser("modelos", help="lista os modelos candidatos da triagem")
+    t = sub.add_parser("triagem", help="(opcional) roda os 6 casos básicos em modelos candidatos")
+    t.add_argument("--modelos", help="ids separados por vírgula (padrão: os marcados como ativos)")
+    t.add_argument("--rag", action="store_true", help="usa a mesma recuperação para todos os modelos")
     a = ap.parse_args(argv)
 
     try:
@@ -52,15 +58,32 @@ def main(argv=None):
             gerar()
             return 0
 
-        from .llm import ClienteGemini
-        cliente = ClienteGemini(cfg, config.chave_api())
+        if a.cmd == "modelos":
+            from .triagem import listar
+            print(listar())
+            return 0
+        if a.cmd == "triagem":
+            from .triagem import rodar_triagem
+            rodar_triagem(cfg, a.modelos.split(",") if a.modelos else None, a.rag)
+            return 0
+        if a.cmd == "demonstrar-falha":
+            from .fluxo import executar, exibir
+            from .provedores import criar_cliente
+            falso = criar_cliente(cfg, chave="chave-invalida-de-demonstracao")
+            r = executar(falso, cfg, config.obter(cfg, a.config), "Qual é o valor da bolsa?", caso="falha_demo")
+            print(exibir(r))
+            print("\nLinha do registro em registros/ (caso falha_demo).")
+            return 0 if r["erro"] else 1
+
+        from .provedores import criar_cliente
+        cliente = criar_cliente(cfg)
         if a.cmd == "indexar":
             from .indice import indexar
             from .particionamento import particionar_corpus
             indexar(cfg, cliente, particionar_corpus(cfg))
         elif a.cmd == "perguntar":
             from .fluxo import executar, exibir
-            conf = config.obter(cfg, a.config or cfg["configuracao_recomendada"])
+            conf = config.obter(cfg, a.config or cfg.get("configuracao_recomendada") or "A")
             r = executar(cliente, cfg, conf, a.pergunta, a.rag)
             print(exibir(r))
             return 1 if r["erro"] else 0

@@ -1,0 +1,13 @@
+{
+  "observacao": "Triagem opcional. Confira IDs, preços e cotas na página do provedor antes de rodar (consultados em 30/12/2026).",
+  "modelos": [
+    {"id": "g35-flash-lite", "ativo": true, "provedor": "gemini", "modelo": "gemini-3.5-flash-lite", "thinking_level": "minimal"},
+    {"id": "g31-flash-lite", "ativo": true, "provedor": "gemini", "modelo": "gemini-3.1-flash-lite", "thinking_level": "minimal"},
+    {"id": "g-helium", "ativo": true, "provedor": "gemini", "modelo": "gemini-helium", "thinking_level": "minimal"},
+    {"id": "g38-flash", "ativo": false, "provedor": "gemini", "modelo": "gemini-3.8-flash", "thinking_level": "low"},
+    {"id": "sabiazinho-4", "ativo": false, "provedor": "openai_compativel", "modelo": "sabiazinho-4", "base_url": "https://chat.maritaca.ai/api", "chave_env": "MARITACA_API_KEY", "modo_json": false},
+    {"id": "groq-gpt-oss-20b", "ativo": false, "provedor": "openai_compativel", "modelo": "openai/gpt-oss-20b", "base_url": "https://api.groq.com/openai/v1", "chave_env": "GROQ_API_KEY", "espera_segundos": 30},
+    {"id": "local-gemma4", "ativo": false, "provedor": "openai_compativel", "modelo": "gemma4:e4b", "base_url": "http://localhost:11434/v1", "espera_segundos": 0},
+    {"id": "local-qwen35", "ativo": false, "provedor": "openai_compativel", "modelo": "qwen3.5:9b", "base_url": "http://localhost:11434/v1", "espera_segundos": 0}
+  ]
+}

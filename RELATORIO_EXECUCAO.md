@@ -29,9 +29,19 @@
 
 **Ressalva de desenho:** em B o formato é pedido no texto e imposto por schema; o efeito medido é o do pacote "saída estruturada".
 
+### Triagem de modelos (opcional, anterior à comparação obrigatória)
+
+Candidatos e critérios em [`docs/MODELOS_CANDIDATOS.md`](docs/MODELOS_CANDIDATOS.md). Seis casos básicos, formato livre, uma execução por caso; serve para escolher o modelo, não para concluir sobre ele.
+
+<!-- triagem:inicio -->
+[PREENCHER com a tabela da triagem, ou escreva "triagem não realizada"]
+<!-- triagem:fim -->
+
+Modelo escolhido e motivo: [PREENCHER]
+
 ## 3. Critérios e casos
 
-Rubrica 0–3 e colunas complementares em [`avaliacao/criterios.md`](avaliacao/criterios.md). 13 casos em [`casos/casos_teste.json`](casos/casos_teste.json): diretos (C01, C02), combinados (C03, C04, C13), ambíguos (C05, C06), ausentes (C07), indução a invenção (C08, C09, C10) e fora do escopo (C11, C12).
+Rubrica 0–3 e colunas complementares em [`avaliacao/criterios.md`](avaliacao/criterios.md). 14 casos em [`casos/casos_teste.json`](casos/casos_teste.json): diretos (C01, C02), combinados (C03, C04, C13), ambíguos (C05, C06), ausentes (C07), indução a invenção (C08, C09, C10) e fora do escopo (C11, C12, C14).
 
 Gabarito conferido nos documentos em: [PREENCHER data] · Ajustes feitos antes das execuções: [PREENCHER]
 
@@ -55,7 +65,7 @@ Registros em `registros/*.jsonl`: caso, configuração, condição, etapa, resul
 
 **Falha demonstrada:** [PREENCHER: comando, saída e linha do registro]
 
-## 6. Comparação sistemática (Intermediário, 13 casos)
+## 6. Comparação sistemática (Intermediário, 14 casos)
 
 <!-- intermediario:inicio -->
 [PREENCHER]
@@ -79,8 +89,8 @@ Síntese da consistência: [PREENCHER]
 ## 7. Corpus e RAG
 
 - **Fontes, datas, versões e contradições:** [`corpus/README.md`](corpus/README.md).
-- **Particionamento:** a unidade é a cláusula numerada (ou pergunta do FAQ), porque as regras do edital são curtas e citáveis por item. Cláusulas vizinhas da mesma seção são agrupadas até ~900 caracteres (máximo 1500), com o título da seção nos metadados. Cronogramas ficam inteiros (até 3000) para não separar evento e data. Não há sobreposição, pois o corte respeita limites de cláusula. Anexos são seções próprias.
-- **Resultado do particionamento:** [PREENCHER nº de trechos, média de caracteres, problemas vistos em tabelas]
+- **Particionamento:** a unidade é a cláusula numerada (ou pergunta do FAQ), porque as regras do edital são curtas e citáveis por item. Cláusulas vizinhas da mesma seção são agrupadas até ~900 caracteres (máximo 1500), com o título da seção nos metadados. Cronogramas ficam inteiros (até 3000) para não separar evento e data. Não há sobreposição, pois o corte respeita limites de cláusula. Anexos são seções próprias. O sumário do edital é retirado e usado como lista dos títulos válidos: sem isso, o corpo inteiro ficava rotulado como "ANEXO IX" (erro da primeira versão, corrigido antes de qualquer execução com RAG).
+- **Resultado do particionamento:** 71 trechos, média de 869 caracteres. Problemas vistos em tabelas: [PREENCHER após inspecionar `trechos.json`]
 - **Embeddings:** `gemini-embedding-2`, 768 dimensões, prefixos de documento e consulta.
 - **Índice:** arquivo JSON local; similaridade de cosseno; busca exaustiva (suficiente para o volume).
 - **Recuperação:** `top_k=5`, ordem decrescente de score, descarte abaixo de `score_minimo`.

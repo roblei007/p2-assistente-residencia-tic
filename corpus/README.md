@@ -18,6 +18,10 @@ O enunciado pede de três a cinco documentos. A página do site reúne dois cont
 
 **Tratamento:** os três documentos são indexados; cada trecho leva data e vigência no cabeçalho e o prompt manda prevalecer o mais recente. O edital antigo foi mantido porque contém a maioria das regras.
 
+## Verificações
+
+Em 30/12/2026 a página oficial ainda apontava a alteração de 22/12/2026 como a mais recente e o cronograma era o mesmo. Refaça essa conferência antes das execuções finais.
+
 ## Fora do corpus
 
 As listas de classificados publicadas no site contêm nomes de pessoas e **não** são usadas.

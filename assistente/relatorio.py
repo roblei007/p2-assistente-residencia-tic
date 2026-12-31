@@ -80,7 +80,7 @@ def substituir(texto, marcador, conteudo):
 def gerar():
     alvo = RAIZ / "RELATORIO_EXECUCAO.md"
     texto = alvo.read_text(encoding="utf-8")
-    for fase in FASES:
+    for fase in (*FASES, "triagem"):
         arquivos = sorted((RAIZ / "resultados").glob(f"{fase}_2*.csv"))
         if not arquivos:
             continue

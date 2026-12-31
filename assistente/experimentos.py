@@ -4,7 +4,7 @@ import json
 import time
 from datetime import datetime
 
-from .config import RAIZ, obter
+from .config import RAIZ, ErroConfiguracao, obter
 from .fluxo import executar
 
 AUTOMATICAS = ["caso", "tipo", "configuracao", "condicao", "repeticao", "data", "modelo", "parametros",
@@ -32,6 +32,9 @@ def planejar(cfg, fase):
     casos, conjuntos = carregar_casos()
     reps = 3 if fase.endswith("repeticoes") else 1
     if fase.startswith("rag"):
+        if not cfg.get("configuracao_recomendada"):
+            raise ErroConfiguracao("Defina 'configuracao_recomendada' (A ou B) em config/configuracoes.json, "
+                                   "com base nos resultados de A e B, antes da comparação com RAG.")
         variantes = [(cfg["configuracao_recomendada"], False), (cfg["configuracao_recomendada"], True)]
     else:
         variantes = [(nome, False) for nome in cfg["configuracoes"]]

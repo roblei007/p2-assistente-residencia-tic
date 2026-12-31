@@ -50,7 +50,9 @@ def test_recuperacao_ordena_e_filtra(cfg, tmp_path):
 def test_plano_e_experimento_completo(cfg, tmp_path):
     assert len(experimentos.planejar(cfg, "basico")) == 12
     assert len(experimentos.planejar(cfg, "repeticoes")) == 18
+    cfg["configuracao_recomendada"] = "B"
     assert len(experimentos.planejar(cfg, "rag_repeticoes")) == 18
+    assert len(experimentos.planejar(cfg, "intermediario")) == 28
 
     class Cliente:
         def gerar(self, s, m, formato):

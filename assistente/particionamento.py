@@ -5,31 +5,75 @@ import re
 from .config import RAIZ
 
 CLAUSULA = re.compile(r"^(\d{1,2}\.(?:\d{1,2}\.?)*)\s+\S")
-ANEXO = re.compile(r"^ANEXO\s+[IVX]+\b", re.I)
 
 
-def _e_titulo(linha):
-    """Seção: ANEXO, item de um nível em maiúsculas, ou cabeçalhos da página do site."""
-    if ANEXO.match(linha):
-        return True
-    m = re.match(r"^\d{1,2}\.\s+(.+)", linha)
-    if m:
-        letras = [c for c in m.group(1) if c.isalpha()]
-        return bool(letras) and sum(c.isupper() for c in letras) / len(letras) > 0.7
-    return linha.lower().strip() in ("cronograma", "perguntas frequentes")
+CHAVE_TITULO = re.compile(r"^(ANEXO\s+[IVX]+\b|\d{1,2}(?:\.\d{1,2})*\.)\s*[-–]?\s*(.*)")
+
+
+def _normalizar(t):
+    return " ".join(t.lower().split())
+
+
+def separar_sumario(texto):
+    """Retira o bloco 'Sumário' e devolve (texto, {chave: título}) com os títulos que ele lista."""
+    linhas = texto.splitlines()
+    inicio = next((i for i, l in enumerate(linhas) if l.strip() == "Sumário"), None)
+    if inicio is None:
+        return texto, {}
+    titulos, entrada, i = {}, "", inicio + 1
+    while i < len(linhas):
+        linha = linhas[i].strip()
+        m = CHAVE_TITULO.match(linha)
+        if m and m.group(1) in titulos:  # a chave se repetiu: o corpo começou
+            break
+        entrada = f"{entrada} {linha}".strip()
+        pagina = re.search(r"\s+\d{1,3}$", entrada)
+        if pagina:  # entrada completa (pode ocupar mais de uma linha)
+            m = CHAVE_TITULO.match(entrada[: pagina.start()])
+            if not m:
+                break
+            titulos[m.group(1)] = m.group(2)
+            entrada = ""
+        i += 1
+    return "\n".join(linhas[:inicio] + linhas[i:]), titulos
+
+
+def _titulo(linha, sumario):
+    """Devolve o nome da seção quando a linha abre uma seção; senão, None."""
+    limpa = linha.strip()
+    if limpa.lower() in ("cronograma", "perguntas frequentes"):
+        return limpa
+    if re.match(r"^\d\.\s+O cronograma completo", limpa):
+        return "Cronograma completo (alteração)"
+    m = CHAVE_TITULO.match(limpa)
+    if not m:
+        return None
+    chave, resto = m.group(1), m.group(2)
+    if sumario:  # só é título o que o sumário do documento lista
+        esperado = sumario.get(chave)
+        if esperado is not None and _normalizar(resto)[:12] == _normalizar(esperado)[:12]:
+            return f"{chave} - {esperado}" if chave.startswith("ANEXO") else f"{chave} {esperado}"
+        return None
+    if chave.startswith("ANEXO"):
+        return limpa
+    letras = [c for c in resto if c.isalpha()]
+    if chave.count(".") == 1 and letras and sum(c.isupper() for c in letras) / len(letras) > 0.7:
+        return limpa
+    return None
 
 
 def _unidades(texto):
-    """Divide em (seção, unidade). Nova unidade a cada cláusula ou pergunta."""
+    """Divide em (seção, unidade). Nova unidade a cada título, cláusula ou pergunta."""
+    texto, sumario = separar_sumario(texto)
     secao, atual = "Abertura", []
     for linha in texto.splitlines():
-        titulo = _e_titulo(linha)
+        titulo = _titulo(linha, sumario)
         if titulo or CLAUSULA.match(linha) or linha.endswith("?"):
             if atual:
                 yield secao, "\n".join(atual)
                 atual = []
         if titulo:
-            secao = linha.strip()
+            secao = titulo
         atual.append(linha)
     if atual:
         yield secao, "\n".join(atual)
